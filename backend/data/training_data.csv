@@ -1,0 +1,1756 @@
+text,intent,category,sentiment,urgency,response_required,follow_up,priority_score,priority_band
+My payment is showing as pending for 2 days now.,payment_pending,finance,negative,medium,1,0,71,important
+"I can't log in to my account, it shows an error.",login_issue,support,negative,high,1,0,60,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,positive,low,1,0,14,low
+I received the wrong product in my order.,product_issue,support,negative,low,1,0,30,normal
+"Please respond immediately, I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+Where is your office located?,general_enquiry,other,neutral,medium,1,0,26,normal
+This is the second time I've faced service from you.,poor_service,complaint,negative,medium,1,0,55,important
+"This is critical, Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+I need this right now - really My password reset link isn't working.,login_issue,support,very_negative,high,1,0,100,critical
+"I need this ASAP. I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,100,critical
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,low,1,0,68,important
+What is the price of this item?,price_enquiry,sales,neutral,low,1,0,16,low
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,29,normal
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,38,normal
+Here's some feedback on the service I received. No rush at all.,feedback,other,positive,low,1,0,7,low
+Can I get a discount on this order?,discount_request,sales,neutral,low,1,0,20,low
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,63,important
+really I experienced service from your support team.,poor_service,complaint,very_negative,medium,1,0,66,important
+"I need this right now - really My payment failed, but the amount was deducted from my account.",payment_failed,finance,very_negative,high,1,0,100,critical
+This item stopped working after two days.,product_issue,support,negative,medium,1,0,38,normal
+There is an issue with the items in my order.,order_issue,support,negative,low,1,0,26,normal
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,medium,1,0,42,normal
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,16,low
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,25,normal
+I paid but the status still says pending.,payment_pending,finance,negative,medium,1,0,95,critical
+There is an issue with the items in my order. Whenever you get a chance is fine.,order_issue,support,negative,low,1,0,27,normal
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,medium,1,0,20,low
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,23,low
+"I need this ASAP. Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+seriously The service has been going on for over a week now.,delayed_service,complaint,very_negative,medium,1,0,56,important
+"very The product isn't working as expected, please help.",technical_issue,support,very_negative,low,1,0,34,normal
+"Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+"I need this ASAP. My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,26,normal
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,low,1,0,14,low
+"Okay, noted, thanks.",no_action_required,other,neutral,low,0,0,6,low
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,medium,1,0,71,important
+Do you have this product in blue color?,product_enquiry,sales,positive,medium,1,0,17,low
+seriously I experienced service from your support team.,poor_service,complaint,very_negative,low,1,0,57,important
+very I am very unhappy with the service I received.,customer_complaint,complaint,very_negative,medium,1,0,62,important
+"Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+What are your working hours?,general_enquiry,other,positive,medium,1,0,15,low
+"The product isn't working as expected, please help.",technical_issue,support,negative,low,1,0,31,normal
+I want to talk to your manager about this issue.,manager_request,complaint,positive,medium,1,0,54,important
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,65,important
+"This is critical, I already paid for this but there's no confirmation of my order.",money_deducted,finance,negative,high,1,0,100,critical
+"I am ready to purchase, please share payment details. Take your time.",purchase_request,sales,neutral,low,1,0,36,normal
+Please confirm availability before I place the order.,availability_request,sales,neutral,medium,1,0,33,normal
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,72,important
+"Please confirm, I would like to buy 2 units.",purchase_request,sales,positive,medium,1,0,21,low
+I need this ASAP. The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,100,critical
+Flat 50% off on all items today only. Take your time.,promotional_message,other,positive,low,1,0,0,low
+I see a duplicate transaction on my statement. No rush at all.,transaction_issue,finance,neutral,low,1,0,41,normal
+really The service I received yesterday was very poor.,service_issue,support,very_negative,medium,1,0,53,important
+extremely Why is my transaction still pending?,payment_pending,finance,very_negative,low,1,0,61,important
+extremely This service is really affecting my business. Whenever you get a chance is fine.,delayed_service,complaint,very_negative,low,1,0,53,important
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,medium,1,0,39,normal
+"Emergency! Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+"Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,50,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,34,normal
+"This is critical, extremely I want to escalate this issue, it's been ignored too long.",escalation,complaint,very_negative,high,1,0,100,critical
+The service I got today was really disappointing.,poor_service,complaint,negative,medium,1,0,48,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,58,important
+Do you have availability for size medium?,availability_request,sales,positive,low,1,0,14,low
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,56,important
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,positive,medium,1,0,10,low
+"I'm still waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,72,important
+Flat 50% off on all items today only. Whenever you get a chance is fine.,promotional_message,other,neutral,low,1,0,7,low
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,24,low
+The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,76,very_important
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,34,normal
+extremely I'm facing a technical problem with the website checkout.,technical_issue,support,very_negative,medium,1,0,47,normal
+really My order was cancelled without any notice.,order_issue,support,very_negative,medium,1,0,44,normal
+I received the wrong product in my order.,product_issue,support,negative,low,1,0,27,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,neutral,medium,1,0,39,normal
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+Please share the invoice copy for order 4521.,invoice_request,finance,positive,medium,1,0,33,normal
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,19,low
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,positive,medium,1,0,18,low
+Emergency! Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,100,critical
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,30,normal
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,medium,1,0,80,very_important
+"Congratulations! You have won a free prize, click here. No rush at all.",spam,other,positive,low,0,0,5,low
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,7,low
+My payment is showing as pending for 2 days now.,payment_pending,finance,negative,medium,1,0,72,important
+I would like to request a refund for my cancelled order.,refund_request,finance,neutral,medium,1,0,61,important
+Please process my refund as soon as possible.,refund_request,finance,positive,medium,1,0,53,important
+I experienced service from your support team.,poor_service,complaint,negative,medium,1,0,50,important
+Please share the invoice copy for order 4521.,invoice_request,finance,positive,medium,1,0,40,normal
+"Just checking in, any update on my request? Whenever you get a chance is fine.",followup_required,followup,positive,low,1,1,26,normal
+"Is this item currently in stock, checking availability?",availability_request,sales,positive,medium,1,0,20,low
+"This is critical, I'm locked out of my account since morning.",login_issue,support,negative,high,1,0,97,critical
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,low,1,0,12,low
+really This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,49,normal
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,71,important
+Please connect me with a manager right away.,manager_request,complaint,positive,medium,1,0,51,important
+"I need this ASAP. extremely I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,100,critical
+really Why is my transaction still pending?,payment_pending,finance,very_negative,medium,1,0,68,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,22,low
+I received the wrong product in my order.,product_issue,support,negative,medium,1,0,36,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,7,low
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,47,normal
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,low,1,0,28,normal
+"Alright, got it.",no_action_required,other,neutral,low,0,0,10,low
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,medium,1,0,43,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,positive,medium,1,0,57,important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,46,normal
+"any update, I haven't heard back from anyone.",followup_required,followup,positive,medium,1,1,39,normal
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,25,normal
+"I sent a message two days ago, please update please.",followup_required,followup,positive,medium,1,1,44,normal
+Your technician did not complete the installation properly.,service_issue,support,negative,low,1,0,33,normal
+really This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,55,important
+Why is my transaction still pending? No rush at all.,payment_pending,finance,negative,low,1,0,41,normal
+"Please respond immediately, really Please escalate this to your senior team immediately.",escalation,complaint,very_negative,high,1,0,100,critical
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,36,normal
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,15,low
+I need this right now - My account shows incorrect information.,account_issue,support,positive,high,1,0,80,very_important
+My account shows incorrect information.,account_issue,support,neutral,high,1,0,43,normal
+"Okay, noted, thanks.",no_action_required,other,neutral,medium,0,0,23,low
+"I need this right now - I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,100,critical
+I received the wrong product in my order.,product_issue,support,negative,medium,1,0,44,normal
+very This service is really affecting my business.,delayed_service,complaint,very_negative,medium,1,0,68,important
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,57,important
+I want to talk to your manager about this issue.,manager_request,complaint,positive,low,1,0,47,normal
+What is the current status of my request? Take your time.,status_request,followup,neutral,low,1,1,34,normal
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,74,important
+Following up as a reminder on my order.,reminder,followup,neutral,low,1,1,37,normal
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+I am still waiting for a reply from your team.,waiting_for_response,followup,neutral,medium,1,1,74,important
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,53,important
+Emergency! I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,100,critical
+I need this right now - really Please escalate this to your senior team immediately.,escalation,complaint,very_negative,high,1,0,100,critical
+"This is critical, I already paid for this but there's no confirmation of my order.",money_deducted,finance,negative,high,1,0,100,critical
+This is a reminder regarding my earlier message.,reminder,followup,positive,medium,1,1,48,normal
+My order was cancelled without any notice.,order_issue,support,negative,low,1,0,28,normal
+Emergency! My password reset link isn't working.,login_issue,support,negative,high,1,0,100,critical
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,24,low
+"This is critical, very I'm locked out of my account since morning.",login_issue,support,very_negative,high,1,0,100,critical
+seriously I already paid for this but there's no confirmation of my order.,money_deducted,finance,very_negative,high,1,0,100,critical
+"Okay, noted, thanks.",no_action_required,other,positive,medium,0,0,9,low
+"I am ready to purchase, please share payment details.",purchase_request,sales,neutral,low,1,0,33,normal
+Can you please send the quotation for this order?,quotation_request,sales,positive,medium,1,0,24,low
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,medium,1,0,47,normal
+"seriously The product isn't working as expected, please help.",technical_issue,support,very_negative,medium,1,0,52,important
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,20,low
+URGENT - I need help updating my account settings.,account_issue,support,positive,high,1,0,77,very_important
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,29,normal
+What are your working hours?,general_enquiry,other,positive,medium,1,0,17,low
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,22,low
+Do you have this product in blue color?,product_enquiry,sales,positive,medium,1,0,16,low
+I've experienced service again with my request. Take your time.,delayed_service,complaint,negative,low,1,0,36,normal
+I am extremely angry about how this was handled.,angry_customer,complaint,negative,high,1,0,66,important
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,26,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,neutral,medium,1,0,49,normal
+"Sure, sounds good.",no_action_required,other,neutral,low,0,0,14,low
+The service has been going on for over a week now. No rush at all.,delayed_service,complaint,negative,low,1,0,37,normal
+URGENT - You haven't replied to any of my messages.,no_response_received,followup,negative,high,1,1,100,critical
+Please let me know the status of my order.,status_request,followup,positive,medium,1,1,48,normal
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,14,low
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,26,normal
+"Just checking in, please update on my request? No rush at all.",followup_required,followup,neutral,low,1,1,50,important
+"Please respond immediately, My account shows incorrect information.",account_issue,support,positive,high,1,0,88,very_important
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,16,low
+Can you update me on where things stand?,status_request,followup,positive,medium,1,1,29,normal
+My account shows incorrect information.,account_issue,support,positive,high,1,0,32,normal
+Can you tell me the quote for 10 units?,price_enquiry,sales,positive,medium,1,0,24,low
+"Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+I need this right now - I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,19,low
+seriously I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,84,very_important
+I paid but the status still says pending.,payment_pending,finance,negative,medium,1,0,87,very_important
+This service is really affecting my business.,delayed_service,complaint,negative,low,1,0,40,normal
+seriously This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,55,important
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,42,normal
+very The product I received is damaged.,product_issue,support,very_negative,medium,1,0,47,normal
+Please let me know the status of my order.,status_request,followup,neutral,low,1,1,32,normal
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,21,low
+"Earn money fast from home, limited offer, click now.",spam,other,positive,medium,0,0,9,low
+We need a bulk order of 500 units for our store.,bulk_order,sales,positive,medium,1,0,23,low
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,medium,1,0,74,important
+"I can't log in to my account, it shows an error.",login_issue,support,negative,high,1,0,53,important
+"Really appreciate your quick help, thank you! Whenever you get a chance is fine.",appreciation,other,positive,low,0,0,8,low
+"Okay, noted, thanks.",no_action_required,other,positive,medium,0,0,14,low
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+Please let me know the status of my order.,status_request,followup,positive,medium,1,1,38,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,25,normal
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,39,normal
+I need this right now - really The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,very_negative,high,1,0,100,critical
+My transaction failed but I was charged twice. Whenever you get a chance is fine.,transaction_issue,finance,positive,low,1,0,67,important
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,21,low
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,53,important
+Please connect me with a manager right away.,manager_request,complaint,positive,medium,1,0,56,important
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,74,important
+"Emergency! seriously I want to escalate this issue, it's been ignored too long.",escalation,complaint,very_negative,high,1,0,100,critical
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,60,important
+very There is an issue with the items in my order. No rush at all.,order_issue,support,very_negative,low,1,0,45,normal
+"Please respond immediately, This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,100,critical
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,64,important
+"I sent a message two days ago, any update please.",followup_required,followup,neutral,low,1,1,46,normal
+Can you tell me the quote for 10 units?,price_enquiry,sales,neutral,medium,1,0,34,normal
+The service I received yesterday was very poor.,service_issue,support,negative,low,1,0,31,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,low,1,0,24,low
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,28,normal
+Can you update me on where things stand? Take your time.,status_request,followup,neutral,low,1,1,35,normal
+I need a refund since the product was defective.,refund_request,finance,positive,low,1,0,44,normal
+Been waiting for a response since morning.,waiting_for_response,followup,neutral,medium,1,1,69,important
+I experienced service from your support team.,poor_service,complaint,negative,medium,1,0,49,normal
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,67,important
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,15,low
+The service appointment was not handled well.,service_issue,support,negative,low,1,0,34,normal
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,35,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,32,normal
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,20,low
+The service I got today was really disappointing.,poor_service,complaint,negative,medium,1,0,48,normal
+"This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,61,important
+really I am extremely angry about how this was handled.,angry_customer,complaint,very_negative,high,1,0,77,very_important
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,38,normal
+"please update, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,51,important
+I want to buy this product right now.,purchase_request,sales,neutral,medium,1,0,67,important
+Where is your office located?,general_enquiry,other,positive,medium,1,0,12,low
+My order was cancelled without any notice.,order_issue,support,negative,medium,1,0,44,normal
+extremely I've experienced service again with my request.,delayed_service,complaint,very_negative,medium,1,0,64,important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,7,low
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,37,normal
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,medium,1,0,45,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,37,normal
+Do you have this product in blue color?,product_enquiry,sales,positive,medium,1,0,19,low
+Please share the quote for the annual contract.,quotation_request,sales,positive,medium,1,0,26,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,7,low
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,21,low
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,medium,1,0,40,normal
+"Really appreciate your quick help, thank you!",appreciation,other,positive,medium,0,0,16,low
+Can you tell me the price for 10 units?,price_enquiry,sales,positive,medium,1,0,26,normal
+very The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,50,important
+really My order number 4521 seems to be stuck in processing.,order_issue,support,very_negative,medium,1,0,53,important
+really My payment is showing as pending for 2 days now.,payment_pending,finance,very_negative,medium,1,0,85,very_important
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,24,low
+"URGENT - My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+Can you send me more photos of the product?,product_enquiry,sales,neutral,medium,1,0,32,normal
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,low,1,0,41,normal
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,44,normal
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,28,normal
+Please share the quotation for the annual contract.,quotation_request,sales,neutral,medium,1,0,23,low
+"Please respond immediately, I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+This service is really affecting my business.,delayed_service,complaint,negative,low,1,0,37,normal
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,medium,1,0,23,low
+Can you please send the quote for this order?,quotation_request,sales,neutral,low,1,0,17,low
+This item stopped working after two days.,product_issue,support,negative,medium,1,0,46,normal
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,26,normal
+Here's some feedback on the service I received.,feedback,other,neutral,low,1,0,15,low
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,low,1,0,38,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,27,normal
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,20,low
+I paid but the status still says pending.,payment_pending,finance,negative,medium,1,0,99,critical
+"This is critical, My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+seriously The service I received yesterday was very poor.,service_issue,support,very_negative,medium,1,0,50,important
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,medium,1,0,46,normal
+Please confirm availability before I place the order.,availability_request,sales,positive,medium,1,0,26,normal
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,17,low
+This is the second time I've faced service from you.,poor_service,complaint,negative,medium,1,0,50,important
+What is the quote of this item?,price_enquiry,sales,positive,medium,1,0,24,low
+"Can I speak to the manager please, this is important.",manager_request,complaint,positive,medium,1,0,58,important
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,78,very_important
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,medium,1,0,22,low
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,23,low
+Please confirm availability before I place the order. No rush at all.,availability_request,sales,neutral,low,1,0,23,low
+"any update, I haven't heard back from anyone.",followup_required,followup,positive,medium,1,1,46,normal
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,59,important
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,29,normal
+The product I received is damaged.,product_issue,support,negative,medium,1,0,38,normal
+My transaction failed but I was charged twice. Take your time.,transaction_issue,finance,neutral,low,1,0,76,very_important
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,15,low
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,medium,1,0,41,normal
+Please connect me with a manager right away.,manager_request,complaint,neutral,low,1,0,49,normal
+extremely I want to file a complaint about my recent experience.,customer_complaint,complaint,very_negative,medium,1,0,85,very_important
+My payment is showing as pending for 2 days now. Whenever you get a chance is fine.,payment_pending,finance,negative,low,1,0,61,important
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,44,normal
+Do you have availability for size medium?,availability_request,sales,positive,medium,1,0,24,low
+seriously This is the second time I've faced service from you.,poor_service,complaint,very_negative,medium,1,0,67,important
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,neutral,medium,1,0,24,low
+I paid but the status still says pending. Take your time.,payment_pending,finance,negative,low,1,0,79,very_important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,42,normal
+Please connect me with a manager right away. Take your time.,manager_request,complaint,neutral,low,1,0,56,important
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+Do you have availability for size medium?,availability_request,sales,positive,medium,1,0,25,normal
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,24,low
+Check out our new collection launching this weekend!,promotional_message,other,positive,medium,1,0,15,low
+"Please respond immediately, My password reset link isn't working.",login_issue,support,negative,high,1,0,100,critical
+"Sure, sounds good.",no_action_required,other,neutral,low,0,0,10,low
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,9,low
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,15,low
+"seriously I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,73,important
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,medium,1,0,26,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,63,important
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,44,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,neutral,low,1,0,35,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,15,low
+Can you please send the quotation for this order?,quotation_request,sales,neutral,medium,1,0,26,normal
+Why is my transaction still pending? No rush at all.,payment_pending,finance,negative,low,1,0,40,normal
+What is the quote of this item?,price_enquiry,sales,positive,medium,1,0,24,low
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,34,normal
+URGENT - I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,100,critical
+URGENT - My account shows incorrect information.,account_issue,support,neutral,high,1,0,94,critical
+URGENT - You haven't replied to any of my messages.,no_response_received,followup,negative,high,1,1,100,critical
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,25,normal
+"Alright, got it.",no_action_required,other,neutral,low,0,0,6,low
+I need this ASAP. very You haven't replied to any of my messages.,no_response_received,followup,very_negative,high,1,1,100,critical
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,81,very_important
+This is a reminder regarding my earlier message.,reminder,followup,positive,medium,1,1,36,normal
+What is the quote of this item?,price_enquiry,sales,neutral,medium,1,0,23,low
+extremely I'm facing a technical problem with the website checkout.,technical_issue,support,very_negative,low,1,0,44,normal
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,46,normal
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,43,normal
+This is a reminder regarding my earlier message.,reminder,followup,positive,low,1,1,16,low
+URGENT - I need help updating my account settings.,account_issue,support,neutral,high,1,0,85,very_important
+Can you send me more photos of the product? Take your time.,product_enquiry,sales,neutral,low,1,0,12,low
+How much does the premium package cost?,price_enquiry,sales,neutral,medium,1,0,33,normal
+Please share the quotation for the annual contract. No rush at all.,quotation_request,sales,neutral,low,1,0,12,low
+What is the current status of my request? No rush at all.,status_request,followup,neutral,low,1,1,37,normal
+My payment is showing as pending for 2 days now.,payment_pending,finance,negative,low,1,0,63,important
+"Please respond immediately, My password reset link isn't working.",login_issue,support,negative,high,1,0,100,critical
+extremely The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,low,1,0,44,normal
+really I'm facing a technical problem with the website checkout. Take your time.,technical_issue,support,very_negative,low,1,0,42,normal
+"This is critical, This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,100,critical
+"Great experience overall, thanks for the support. Whenever you get a chance is fine.",appreciation,other,positive,low,0,0,0,low
+I am still still waiting for a reply from your team.,waiting_for_response,followup,positive,medium,1,1,60,important
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,23,low
+How much does the premium package cost? Whenever you get a chance is fine.,price_enquiry,sales,positive,low,1,0,10,low
+really I experienced service from your support team.,poor_service,complaint,very_negative,medium,1,0,65,important
+The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,75,very_important
+"Congratulations! You have won a free prize, click here. Take your time.",spam,other,positive,low,0,0,0,low
+"Okay, noted, thanks.",no_action_required,other,neutral,medium,0,0,15,low
+Please share the quotation for the annual contract.,quotation_request,sales,positive,medium,1,0,21,low
+Following up as a reminder on my order.,reminder,followup,neutral,low,1,1,44,normal
+We need a bulk order of 500 units for our store.,bulk_order,sales,positive,medium,1,0,24,low
+"Please respond immediately, seriously Please escalate this to your senior team immediately.",escalation,complaint,very_negative,high,1,0,100,critical
+"Please confirm, I would like to purchase 2 units. Whenever you get a chance is fine.",purchase_request,sales,neutral,low,1,0,16,low
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,medium,1,0,25,normal
+I paid but the status still says pending. Take your time.,payment_pending,finance,negative,low,1,0,82,very_important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,18,low
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,42,normal
+"very This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,very_negative,high,1,0,100,critical
+Thank you very much. Your service was excellent. No rush at all.,appreciation,other,positive,low,0,0,8,low
+very There is an issue with the items in my order.,order_issue,support,very_negative,medium,1,0,55,important
+Can you update me on where things stand?,status_request,followup,positive,medium,1,1,32,normal
+"Alright, got it.",no_action_required,other,neutral,low,0,0,16,low
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,medium,0,0,21,low
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,48,normal
+"I am ready to buy, please share payment details.",purchase_request,sales,positive,medium,1,0,35,normal
+Your technician did not complete the installation properly.,service_issue,support,negative,medium,1,0,35,normal
+"Can I speak to the manager please, this is important. No rush at all.",manager_request,complaint,neutral,low,1,0,51,important
+Can you please send the quotation for this order?,quotation_request,sales,neutral,low,1,0,21,low
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,positive,medium,1,0,18,low
+Can you send me more photos of the product? Whenever you get a chance is fine.,product_enquiry,sales,neutral,low,1,0,12,low
+"Alright, got it.",no_action_required,other,positive,medium,0,0,9,low
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,medium,1,0,73,important
+My password reset link isn't working.,login_issue,support,negative,high,1,0,54,important
+Flat 50% off on all items today only.,promotional_message,other,neutral,low,1,0,4,low
+What are the specifications of this item?,product_enquiry,sales,neutral,low,1,0,21,low
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,14,low
+"This is critical, seriously This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,very_negative,high,1,0,100,critical
+I am still still waiting for a reply from your team. Take your time.,waiting_for_response,followup,neutral,low,1,1,73,important
+Just a gentle reminder about my pending request.,reminder,followup,positive,medium,1,1,31,normal
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,20,low
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,low,1,0,18,low
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,medium,1,0,24,low
+very My payment is showing as pending for 2 days now.,payment_pending,finance,very_negative,medium,1,0,87,very_important
+I want to talk to your manager about this issue.,manager_request,complaint,positive,medium,1,0,56,important
+extremely My order was cancelled without any notice.,order_issue,support,very_negative,low,1,0,46,normal
+Flat 50% off on all items today only. Take your time.,promotional_message,other,positive,low,1,0,7,low
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,32,normal
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,32,normal
+"I need this right now - Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,16,low
+"Earn money fast from home, limited offer, click now.",spam,other,positive,low,0,0,0,low
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,40,normal
+Can you please send the quotation for this order?,quotation_request,sales,neutral,medium,1,0,28,normal
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,34,normal
+Emergency! very I'm locked out of my account since morning.,login_issue,support,very_negative,high,1,0,100,critical
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,47,normal
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,6,low
+The app keeps crashing every time I open it.,technical_issue,support,negative,low,1,0,27,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,positive,medium,1,0,40,normal
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,43,normal
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,31,normal
+I am still waiting for a reply from your team.,waiting_for_response,followup,neutral,medium,1,1,74,important
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,medium,0,0,26,normal
+Check out our new collection launching this weekend!,promotional_message,other,positive,medium,1,0,13,low
+I am still waiting for a reply from your team.,waiting_for_response,followup,positive,medium,1,1,69,important
+Flat 50% off on all items today only.,promotional_message,other,neutral,low,1,0,7,low
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,medium,1,0,46,normal
+Do you have availability for size medium? Take your time.,availability_request,sales,neutral,low,1,0,17,low
+This service is really affecting my business.,delayed_service,complaint,negative,low,1,0,38,normal
+The service appointment was not handled well.,service_issue,support,negative,low,1,0,33,normal
+"Emergency! Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+URGENT - There is a problem with my account details.,account_issue,support,neutral,high,1,0,89,very_important
+This is a reminder regarding my earlier message.,reminder,followup,positive,medium,1,1,36,normal
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,low,1,0,24,low
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,medium,1,0,35,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,positive,medium,1,0,42,normal
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,25,normal
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,17,low
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,neutral,low,1,0,13,low
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,medium,1,0,22,low
+My account shows incorrect information.,account_issue,support,neutral,high,1,0,49,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,positive,medium,1,0,60,important
+I am still still waiting for a reply from your team.,waiting_for_response,followup,positive,medium,1,1,56,important
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,62,important
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,53,important
+I paid but the status still says pending.,payment_pending,finance,negative,medium,1,0,98,critical
+"really The product isn't working as expected, please help.",technical_issue,support,very_negative,medium,1,0,46,normal
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,33,normal
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,49,normal
+"extremely My payment failed, but the amount was deducted from my account.",payment_failed,finance,very_negative,high,1,0,100,critical
+"I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,93,critical
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,63,important
+really My payment is showing as pending for 2 days now.,payment_pending,finance,very_negative,medium,1,0,82,very_important
+extremely I'm locked out of my account since morning.,login_issue,support,very_negative,high,1,0,62,important
+Can I get a discount on this order?,discount_request,sales,neutral,low,1,0,20,low
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,23,low
+I experienced service from your support team.,poor_service,complaint,negative,medium,1,0,54,important
+I want to talk to your manager about this issue.,manager_request,complaint,neutral,low,1,0,48,normal
+I need help updating my account settings.,account_issue,support,positive,high,1,0,37,normal
+very I want to file a complaint about my recent experience.,customer_complaint,complaint,very_negative,medium,1,0,79,very_important
+very This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,55,important
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,19,low
+"Please confirm, I would like to buy 2 units.",purchase_request,sales,neutral,medium,1,0,29,normal
+Been still waiting for a response since morning.,waiting_for_response,followup,neutral,medium,1,1,78,very_important
+Emergency! You haven't replied to any of my messages.,no_response_received,followup,negative,high,1,1,100,critical
+Thank you very much. Your service was excellent.,appreciation,other,positive,low,0,0,0,low
+I would like to see a demo before purchasing.,demo_request,sales,neutral,medium,1,0,32,normal
+There is an issue with the items in my order.,order_issue,support,negative,low,1,0,36,normal
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,17,low
+Been waiting for a response since morning.,waiting_for_response,followup,positive,medium,1,1,58,important
+"Great experience overall, thanks for the support.",appreciation,other,positive,low,0,0,0,low
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,35,normal
+"Please respond immediately, I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,100,critical
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,low,0,0,11,low
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,low,1,0,35,normal
+Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,76,very_important
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,14,low
+"I am ready to purchase, please share payment details.",purchase_request,sales,neutral,medium,1,0,42,normal
+My password reset link isn't working.,login_issue,support,negative,high,1,0,60,important
+really The service appointment was not handled well.,service_issue,support,very_negative,medium,1,0,55,important
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,low,1,0,19,low
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+I would like to see a demo before purchasing.,demo_request,sales,neutral,medium,1,0,31,normal
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,25,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,40,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,13,low
+This is the second time I've faced service from you.,poor_service,complaint,negative,low,1,0,41,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,medium,1,0,45,normal
+Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,60,important
+The service I received yesterday was very poor. Whenever you get a chance is fine.,service_issue,support,negative,low,1,0,36,normal
+seriously I received the wrong product in my order.,product_issue,support,very_negative,medium,1,0,49,normal
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,low,1,0,58,important
+"This is critical, extremely I want to escalate this issue, it's been ignored too long.",escalation,complaint,very_negative,high,1,0,100,critical
+Do you have availability for size medium?,availability_request,sales,positive,medium,1,0,25,normal
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,16,low
+"Please confirm, I would like to buy 2 units.",purchase_request,sales,neutral,low,1,0,22,low
+The service appointment was not handled well. Whenever you get a chance is fine.,service_issue,support,negative,low,1,0,33,normal
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,26,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,34,normal
+There is an issue with the items in my order.,order_issue,support,negative,medium,1,0,36,normal
+Do you have this product in blue color?,product_enquiry,sales,neutral,low,1,0,13,low
+extremely The product I received is damaged. No rush at all.,product_issue,support,very_negative,low,1,0,40,normal
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,21,low
+"extremely I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,60,important
+"extremely This is a complaint, I expected much better from you.",customer_complaint,complaint,very_negative,medium,1,0,83,very_important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,36,normal
+What is the quote of this item?,price_enquiry,sales,neutral,low,1,0,17,low
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,10,low
+Please process my refund as soon as possible.,refund_request,finance,positive,medium,1,0,51,important
+"seriously This is a complaint, I expected much better from you.",customer_complaint,complaint,very_negative,medium,1,0,81,very_important
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,medium,1,0,14,low
+Been still waiting for a response since morning.,waiting_for_response,followup,neutral,low,1,1,74,important
+very The product I received is damaged. No rush at all.,product_issue,support,very_negative,low,1,0,45,normal
+Please confirm availability before I place the order.,availability_request,sales,neutral,medium,1,0,25,normal
+What is the quote of this item?,price_enquiry,sales,neutral,low,1,0,15,low
+Where is your office located?,general_enquiry,other,neutral,medium,1,0,16,low
+What is the quote of this item? Take your time.,price_enquiry,sales,positive,low,1,0,10,low
+Here's some feedback on the service I received.,feedback,other,neutral,low,1,0,8,low
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,51,important
+seriously This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,54,important
+I experienced service from your support team. Take your time.,poor_service,complaint,negative,low,1,0,46,normal
+seriously The service has been going on for over a week now.,delayed_service,complaint,very_negative,medium,1,0,63,important
+"Good morning, I wanted to know more about what you offer. Whenever you get a chance is fine.",new_enquiry,sales,neutral,low,1,0,24,low
+I need the GST invoice for accounting purposes. Take your time.,invoice_request,finance,positive,low,1,0,32,normal
+"URGENT - really I want to escalate this issue, it's been ignored too long.",escalation,complaint,very_negative,high,1,0,100,critical
+"follow up, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,66,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,positive,medium,1,0,25,normal
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,39,normal
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,medium,1,0,69,important
+"seriously This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,very_negative,high,1,0,71,important
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,82,very_important
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,23,low
+"URGENT - Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+"Great experience overall, thanks for the support. No rush at all.",appreciation,other,positive,low,0,0,7,low
+"Hello, is your business still active? I'm interested in your services. No rush at all.",new_enquiry,sales,neutral,low,1,0,22,low
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,medium,1,0,14,low
+"My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+seriously The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,50,important
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,medium,1,0,49,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,medium,1,0,41,normal
+very Your technician did not complete the installation properly.,service_issue,support,very_negative,low,1,0,41,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,67,important
+What is the quote of this item?,price_enquiry,sales,positive,medium,1,0,20,low
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,15,low
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,low,1,0,67,important
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,7,low
+"This is critical, This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,100,critical
+"Please respond immediately, My password reset link isn't working.",login_issue,support,negative,high,1,0,100,critical
+"URGENT - Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,medium,1,0,24,low
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,41,normal
+Can you handle a bulk order of 1000 pieces this month? No rush at all.,bulk_order,sales,neutral,low,1,0,21,low
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,low,1,0,14,low
+"Good morning, I wanted to know more about what you offer. Whenever you get a chance is fine.",new_enquiry,sales,neutral,low,1,0,15,low
+"I am ready to buy, please share payment details. Take your time.",purchase_request,sales,neutral,low,1,0,37,normal
+"Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,low,1,0,20,low
+I received the wrong product in my order.,product_issue,support,negative,low,1,0,27,normal
+How much does the premium package cost?,price_enquiry,sales,neutral,medium,1,0,30,normal
+Here's some feedback on the service I received.,feedback,other,positive,medium,1,0,13,low
+I am still waiting for a reply from your team.,waiting_for_response,followup,neutral,low,1,1,65,important
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,41,normal
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,32,normal
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,15,low
+Can we schedule a demo of your product?,demo_request,sales,neutral,medium,1,0,23,low
+"really This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,very_negative,high,1,0,97,critical
+extremely I am very unhappy with the service I received.,customer_complaint,complaint,very_negative,medium,1,0,64,important
+"This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,66,important
+I paid but the status still says pending.,payment_pending,finance,negative,medium,1,0,89,very_important
+Can you send me more photos of the product? No rush at all.,product_enquiry,sales,neutral,low,1,0,20,low
+Please let me know the status of my order. Take your time.,status_request,followup,neutral,low,1,1,31,normal
+I want to purchase this product right now.,purchase_request,sales,neutral,medium,1,0,74,important
+"Get a free loan approved instantly, reply YES. Whenever you get a chance is fine.",spam,other,neutral,low,0,0,10,low
+Can we schedule a demo of your product?,demo_request,sales,neutral,medium,1,0,27,normal
+This is a reminder regarding my earlier message.,reminder,followup,neutral,low,1,1,36,normal
+My account shows incorrect information.,account_issue,support,neutral,high,1,0,40,normal
+Check out our new collection launching this weekend! Whenever you get a chance is fine.,promotional_message,other,positive,low,1,0,0,low
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+"Okay, noted, thanks.",no_action_required,other,neutral,low,0,0,16,low
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,23,low
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,low,1,0,36,normal
+"I need this ASAP. Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,medium,1,0,25,normal
+"Alright, got it.",no_action_required,other,positive,medium,0,0,7,low
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,40,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,positive,medium,1,0,33,normal
+"please update, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,46,normal
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,positive,low,1,0,14,low
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,25,normal
+"Sure, sounds good.",no_action_required,other,positive,medium,0,0,11,low
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,medium,1,0,45,normal
+"Just checking in, please update on my request?",followup_required,followup,positive,medium,1,1,42,normal
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,34,normal
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,36,normal
+I would like to see a demo before purchasing.,demo_request,sales,neutral,medium,1,0,31,normal
+Just a gentle reminder about my pending request. Take your time.,reminder,followup,positive,low,1,1,23,low
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,18,low
+What are the specifications of this item?,product_enquiry,sales,neutral,medium,1,0,34,normal
+Can you please send the quote for this order?,quotation_request,sales,neutral,medium,1,0,28,normal
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,low,1,0,14,low
+seriously I experienced service from your support team. No rush at all.,poor_service,complaint,very_negative,low,1,0,53,important
+This service is really affecting my business.,delayed_service,complaint,negative,medium,1,0,49,normal
+The product I received is damaged.,product_issue,support,negative,medium,1,0,36,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,41,normal
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,23,low
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,24,low
+"Please respond immediately, extremely You haven't replied to any of my messages.",no_response_received,followup,very_negative,high,1,1,100,critical
+What is the quote of this item?,price_enquiry,sales,neutral,medium,1,0,32,normal
+extremely My order number 4521 seems to be stuck in processing. Whenever you get a chance is fine.,order_issue,support,very_negative,low,1,0,36,normal
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,14,low
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,low,1,0,22,low
+What is the price of this item?,price_enquiry,sales,neutral,medium,1,0,25,normal
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,42,normal
+What is the current status of my request? Whenever you get a chance is fine.,status_request,followup,neutral,low,1,1,43,normal
+"Earn money fast from home, limited offer, click now.",spam,other,positive,medium,0,0,11,low
+"My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+There is a problem with my account details.,account_issue,support,positive,high,1,0,32,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,positive,medium,1,0,25,normal
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,medium,1,0,70,important
+Please process my refund as soon as possible.,refund_request,finance,neutral,low,1,0,53,important
+The app keeps crashing every time I open it. No rush at all.,technical_issue,support,negative,low,1,0,33,normal
+very I already paid for this but there's no confirmation of my order.,money_deducted,finance,very_negative,high,1,0,100,critical
+Been still waiting for a response since morning.,waiting_for_response,followup,positive,medium,1,1,67,important
+Flat 50% off on all items today only.,promotional_message,other,positive,medium,1,0,7,low
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,23,low
+"any update, I haven't heard back from anyone.",followup_required,followup,positive,medium,1,1,59,important
+I experienced service from your support team. Whenever you get a chance is fine.,poor_service,complaint,negative,low,1,0,44,normal
+What is the price of this item? Take your time.,price_enquiry,sales,positive,low,1,0,10,low
+What are your working hours? Take your time.,general_enquiry,other,positive,low,1,0,0,low
+"Okay, noted, thanks.",no_action_required,other,neutral,medium,0,0,20,low
+Is there any discount available for regular customers? Whenever you get a chance is fine.,discount_request,sales,neutral,low,1,0,21,low
+There is an issue with the items in my order.,order_issue,support,negative,medium,1,0,44,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,neutral,low,1,0,40,normal
+Check out our new collection launching this weekend!,promotional_message,other,positive,medium,1,0,14,low
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,42,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,70,important
+very I placed an order yesterday. I haven't received it.,delivery_issue,support,very_negative,medium,1,0,49,normal
+Is there any discount available for regular customers? Whenever you get a chance is fine.,discount_request,sales,positive,low,1,0,8,low
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,28,normal
+This item stopped working after two days.,product_issue,support,negative,medium,1,0,39,normal
+Can you send me more photos of the product?,product_enquiry,sales,neutral,low,1,0,20,low
+My order was cancelled without any notice.,order_issue,support,negative,medium,1,0,44,normal
+Do you deliver to my area?,general_enquiry,other,positive,medium,1,0,13,low
+"I sent a message two days ago, please update please.",followup_required,followup,neutral,medium,1,1,44,normal
+"Congratulations! You have won a free prize, click here. Take your time.",spam,other,neutral,low,0,0,10,low
+"Good morning, I wanted to know more about what you offer. Whenever you get a chance is fine.",new_enquiry,sales,neutral,low,1,0,19,low
+seriously I've experienced service again with my request.,delayed_service,complaint,very_negative,medium,1,0,58,important
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,65,important
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,22,low
+My account shows incorrect information.,account_issue,support,neutral,high,1,0,48,normal
+The product I received is damaged.,product_issue,support,negative,medium,1,0,45,normal
+"This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,82,very_important
+"I'm waiting, could you please respond? Take your time.",waiting_for_response,followup,neutral,low,1,1,68,important
+Emergency! My account shows incorrect information.,account_issue,support,neutral,high,1,0,95,critical
+Can you send me more photos of the product?,product_enquiry,sales,neutral,medium,1,0,31,normal
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,24,low
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,medium,0,0,20,low
+Please arrange a demo call this week.,demo_request,sales,neutral,low,1,0,14,low
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,25,normal
+I want to talk to your manager about this issue.,manager_request,complaint,neutral,medium,1,0,62,important
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,neutral,low,1,0,22,low
+The product I received is damaged.,product_issue,support,negative,low,1,0,32,normal
+What is the price of this item?,price_enquiry,sales,positive,medium,1,0,19,low
+extremely The service I got today was really disappointing.,poor_service,complaint,very_negative,medium,1,0,56,important
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,48,normal
+"extremely My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,very_negative,medium,1,0,46,normal
+I need this ASAP. There is a problem with my account details.,account_issue,support,neutral,high,1,0,92,critical
+The service I got today was really disappointing.,poor_service,complaint,negative,medium,1,0,47,normal
+My transaction failed but I was charged twice. Take your time.,transaction_issue,finance,neutral,low,1,0,70,important
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,16,low
+Please let me know the status of my order.,status_request,followup,positive,medium,1,1,38,normal
+I am extremely angry about how this was handled.,angry_customer,complaint,negative,high,1,0,63,important
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,low,0,0,16,low
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,medium,0,0,19,low
+Do you have this product in blue color? No rush at all.,product_enquiry,sales,neutral,low,1,0,19,low
+Can we schedule a demo of your product?,demo_request,sales,positive,medium,1,0,15,low
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,low,0,0,12,low
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,33,normal
+I want to purchase this product right now.,purchase_request,sales,positive,low,1,0,51,important
+"Emergency! This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,100,critical
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,18,low
+I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,low,1,0,23,low
+extremely I am very unhappy with the service I received. Whenever you get a chance is fine.,customer_complaint,complaint,very_negative,low,1,0,56,important
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,medium,1,0,89,very_important
+"very I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,79,very_important
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,57,important
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,medium,1,0,14,low
+Do you have availability for size medium? Whenever you get a chance is fine.,availability_request,sales,neutral,low,1,0,19,low
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,positive,medium,1,0,20,low
+Please arrange a demo call this week. Whenever you get a chance is fine.,demo_request,sales,neutral,low,1,0,14,low
+extremely I want to file a complaint about my recent experience.,customer_complaint,complaint,very_negative,low,1,0,78,very_important
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,19,low
+really I'm facing a technical problem with the website checkout.,technical_issue,support,very_negative,medium,1,0,47,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,34,normal
+Can you send me more photos of the product? Whenever you get a chance is fine.,product_enquiry,sales,neutral,low,1,0,17,low
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,51,important
+What is the current status of my request?,status_request,followup,positive,low,1,1,18,low
+very I experienced service from your support team.,poor_service,complaint,very_negative,medium,1,0,66,important
+Please confirm availability before I place the order.,availability_request,sales,neutral,low,1,0,19,low
+"This is critical, Please escalate this to your senior team immediately.",escalation,complaint,negative,high,1,0,100,critical
+This item stopped working after two days.,product_issue,support,negative,medium,1,0,39,normal
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,40,normal
+I am still waiting for a reply from your team.,waiting_for_response,followup,neutral,low,1,1,61,important
+really My order number 4521 seems to be stuck in processing.,order_issue,support,very_negative,medium,1,0,45,normal
+I am extremely angry about how this was handled.,angry_customer,complaint,negative,high,1,0,70,important
+"I sent a message two days ago, any update please.",followup_required,followup,positive,medium,1,1,38,normal
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,76,very_important
+Please let me know the status of my order.,status_request,followup,positive,medium,1,1,33,normal
+I have a suggestion to improve your product.,feedback,other,neutral,medium,1,0,20,low
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,44,normal
+This is the second time I've faced service from you.,poor_service,complaint,negative,medium,1,0,58,important
+seriously I paid but the status still says pending. Whenever you get a chance is fine.,payment_pending,finance,very_negative,low,1,0,91,critical
+"follow up, I haven't heard back from anyone.",followup_required,followup,neutral,low,1,1,45,normal
+"Emergency! very I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,100,critical
+Check out our new collection launching this weekend!,promotional_message,other,neutral,medium,1,0,24,low
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,medium,1,0,40,normal
+very I'm locked out of my account since morning.,login_issue,support,very_negative,high,1,0,65,important
+extremely I am extremely angry about how this was handled.,angry_customer,complaint,very_negative,high,1,0,77,very_important
+really This is the second time I've faced service from you.,poor_service,complaint,very_negative,medium,1,0,63,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,positive,medium,1,0,22,low
+The service I received yesterday was very poor.,service_issue,support,negative,low,1,0,35,normal
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,36,normal
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,medium,1,0,84,very_important
+We need a bulk order of 500 units for our store.,bulk_order,sales,positive,low,1,0,13,low
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,40,normal
+This is the second time I've faced service from you.,poor_service,complaint,negative,low,1,0,36,normal
+Can you tell me the quote for 10 units?,price_enquiry,sales,positive,medium,1,0,16,low
+What are your working hours? Whenever you get a chance is fine.,general_enquiry,other,neutral,low,1,0,5,low
+"any update, I haven't heard back from anyone. Take your time.",followup_required,followup,neutral,low,1,1,52,important
+What is the current status of my request?,status_request,followup,positive,medium,1,1,35,normal
+"I'm still waiting, could you please respond?",waiting_for_response,followup,neutral,low,1,1,75,very_important
+This is the second time I've faced service from you.,poor_service,complaint,negative,medium,1,0,48,normal
+Where is your office located?,general_enquiry,other,neutral,medium,1,0,24,low
+What are your working hours?,general_enquiry,other,neutral,low,1,0,11,low
+I have a suggestion to improve your product.,feedback,other,neutral,medium,1,0,20,low
+seriously My order number 4521 seems to be stuck in processing.,order_issue,support,very_negative,medium,1,0,47,normal
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,medium,1,0,22,low
+"Please respond immediately, I can't log in to my account, it shows an error.",login_issue,support,negative,high,1,0,100,critical
+extremely This service is really affecting my business.,delayed_service,complaint,very_negative,medium,1,0,57,important
+"extremely Payment did not go through, payment failed error shown.",payment_failed,finance,very_negative,high,1,0,100,critical
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,low,1,0,74,important
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,56,important
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,9,low
+seriously The app keeps crashing every time I open it.,technical_issue,support,very_negative,low,1,0,39,normal
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,medium,1,0,46,normal
+"I need this right now - This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,100,critical
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,medium,1,0,28,normal
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,medium,1,0,29,normal
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,44,normal
+Do you deliver to my area?,general_enquiry,other,positive,medium,1,0,13,low
+"I sent a message two days ago, any update please.",followup_required,followup,positive,medium,1,1,43,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,21,low
+Please confirm availability before I place the order.,availability_request,sales,positive,medium,1,0,23,low
+extremely Your technician did not complete the installation properly.,service_issue,support,very_negative,medium,1,0,54,important
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,64,important
+I need this ASAP. I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+The service has been going on for over a week now. No rush at all.,delayed_service,complaint,negative,low,1,0,39,normal
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,medium,1,0,36,normal
+There is a problem with my account details.,account_issue,support,neutral,high,1,0,50,important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,39,normal
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,24,low
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+I've experienced service again with my request.,delayed_service,complaint,negative,low,1,0,39,normal
+Can I get a discount on this order?,discount_request,sales,positive,medium,1,0,26,normal
+extremely This service is really affecting my business. Whenever you get a chance is fine.,delayed_service,complaint,very_negative,low,1,0,57,important
+extremely I experienced service from your support team.,poor_service,complaint,very_negative,low,1,0,52,important
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,low,1,0,29,normal
+extremely I want to file a complaint about my recent experience.,customer_complaint,complaint,very_negative,medium,1,0,82,very_important
+"Sure, sounds good.",no_action_required,other,positive,low,0,0,6,low
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,44,normal
+really I received the wrong product in my order.,product_issue,support,very_negative,medium,1,0,51,important
+"really This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,very_negative,high,1,0,97,critical
+"Really appreciate your quick help, thank you!",appreciation,other,positive,low,0,0,5,low
+"Really appreciate your quick help, thank you!",appreciation,other,positive,medium,0,0,11,low
+I want to purchase this product right now.,purchase_request,sales,neutral,medium,1,0,74,important
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,71,important
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,medium,1,0,22,low
+URGENT - I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,100,critical
+"Sure, sounds good.",no_action_required,other,positive,low,0,0,3,low
+Please confirm availability before I place the order.,availability_request,sales,neutral,low,1,0,15,low
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,57,important
+extremely Why is my transaction still pending?,payment_pending,finance,very_negative,medium,1,0,68,important
+seriously This item stopped working after two days.,product_issue,support,very_negative,low,1,0,42,normal
+My order was cancelled without any notice.,order_issue,support,negative,medium,1,0,36,normal
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,positive,medium,1,0,22,low
+"This is critical, I tried to pay but it shows payment failed on my end.",payment_failed,finance,negative,high,1,0,100,critical
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,21,low
+The delivery is delayed and nobody informed me. No rush at all.,delivery_issue,support,negative,low,1,0,33,normal
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,44,normal
+"Congratulations! You have won a free prize, click here.",spam,other,positive,low,0,0,8,low
+I have a suggestion to improve your product. Whenever you get a chance is fine.,feedback,other,neutral,low,1,0,6,low
+Please confirm availability before I place the order. No rush at all.,availability_request,sales,positive,low,1,0,15,low
+Your technician did not complete the installation properly.,service_issue,support,negative,medium,1,0,39,normal
+"Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+very My order number 4521 seems to be stuck in processing.,order_issue,support,very_negative,medium,1,0,49,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,65,important
+"Alright, got it.",no_action_required,other,positive,medium,0,0,7,low
+Please share the quote for the annual contract. No rush at all.,quotation_request,sales,neutral,low,1,0,14,low
+really My order was cancelled without any notice.,order_issue,support,very_negative,medium,1,0,50,important
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,medium,1,0,23,low
+"Please respond immediately, This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,100,critical
+"I sent a message two days ago, please update please. Take your time.",followup_required,followup,positive,low,1,1,31,normal
+This service is really affecting my business.,delayed_service,complaint,negative,medium,1,0,55,important
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,positive,medium,1,0,15,low
+"I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,68,important
+Can you please send the quotation for this order?,quotation_request,sales,neutral,medium,1,0,33,normal
+very There is an issue with the items in my order.,order_issue,support,very_negative,medium,1,0,45,normal
+really I experienced service from your support team.,poor_service,complaint,very_negative,medium,1,0,66,important
+I am still waiting for a reply from your team.,waiting_for_response,followup,neutral,medium,1,1,85,very_important
+I need this ASAP. There is a problem with my account details.,account_issue,support,neutral,high,1,0,88,very_important
+"Get a free loan approved instantly, reply YES.",spam,other,positive,medium,0,0,18,low
+really This is the second time I've faced service from you.,poor_service,complaint,very_negative,medium,1,0,67,important
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,26,normal
+I would like to see a demo before purchasing. No rush at all.,demo_request,sales,neutral,low,1,0,13,low
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,27,normal
+"I need this ASAP. Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+Emergency! I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+very This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,44,normal
+"follow up, I haven't heard back from anyone.",followup_required,followup,neutral,low,1,1,38,normal
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,16,low
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,low,1,0,13,low
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,43,normal
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,49,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,31,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,70,important
+"Alright, got it.",no_action_required,other,positive,medium,0,0,18,low
+I need help updating my account settings.,account_issue,support,neutral,high,1,0,42,normal
+really I experienced service from your support team.,poor_service,complaint,very_negative,medium,1,0,60,important
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,low,1,0,32,normal
+"This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,85,very_important
+I need this right now - seriously I'm locked out of my account since morning.,login_issue,support,very_negative,high,1,0,100,critical
+"My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,neutral,low,1,0,20,low
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,50,important
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,11,low
+Where is your office located?,general_enquiry,other,neutral,medium,1,0,16,low
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,medium,1,0,50,important
+Is there any discount available for regular customers?,discount_request,sales,positive,medium,1,0,20,low
+Can you send me more photos of the product?,product_enquiry,sales,neutral,low,1,0,13,low
+"Please respond immediately, seriously I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,100,critical
+There is a mismatch in my transaction history.,transaction_issue,finance,neutral,medium,1,0,50,important
+"Get a free loan approved instantly, reply YES.",spam,other,positive,low,0,0,0,low
+I need a quote for 50 pieces by tomorrow. No rush at all.,quotation_request,sales,neutral,low,1,0,15,low
+I need the GST invoice for accounting purposes. Take your time.,invoice_request,finance,neutral,low,1,0,34,normal
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,25,normal
+Here's some feedback on the service I received.,feedback,other,positive,medium,1,0,10,low
+"Please respond immediately, My account shows incorrect information.",account_issue,support,neutral,high,1,0,90,critical
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,55,important
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,36,normal
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,15,low
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,medium,1,0,31,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,positive,medium,1,0,56,important
+Please let me know the status of my order.,status_request,followup,neutral,low,1,1,33,normal
+URGENT - Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,25,normal
+I received the wrong product in my order. Take your time.,product_issue,support,negative,low,1,0,33,normal
+What are the specifications of this item?,product_enquiry,sales,neutral,medium,1,0,29,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,low,1,0,15,low
+very Nobody from your team has responded to me yet.,no_response_received,followup,very_negative,high,1,1,72,important
+seriously The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,54,important
+Is there any discount available for regular customers?,discount_request,sales,positive,medium,1,0,17,low
+Where is your office located?,general_enquiry,other,positive,medium,1,0,18,low
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,medium,1,0,55,important
+"Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,medium,1,0,23,low
+"I'm still waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,68,important
+I received the wrong product in my order.,product_issue,support,negative,medium,1,0,41,normal
+Emergency! very I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,100,critical
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,medium,1,0,43,normal
+I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,49,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,neutral,medium,1,0,50,important
+I paid but the status still says pending.,payment_pending,finance,negative,low,1,0,83,very_important
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,low,1,0,30,normal
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,low,1,0,44,normal
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,low,1,0,12,low
+Please connect me with a manager right away.,manager_request,complaint,positive,medium,1,0,59,important
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,54,important
+I want to talk to your manager about this issue.,manager_request,complaint,neutral,medium,1,0,64,important
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,46,normal
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,medium,1,0,40,normal
+"please update, I haven't heard back from anyone.",followup_required,followup,positive,medium,1,1,47,normal
+The product I received is damaged.,product_issue,support,negative,medium,1,0,39,normal
+I need a refund since the product was defective.,refund_request,finance,neutral,low,1,0,52,important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,17,low
+Can I get a discount on this order?,discount_request,sales,neutral,low,1,0,24,low
+What is the quote of this item?,price_enquiry,sales,neutral,medium,1,0,25,normal
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,36,normal
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,low,1,0,27,normal
+I need this ASAP. really My password reset link isn't working.,login_issue,support,very_negative,high,1,0,100,critical
+Here's some feedback on the service I received.,feedback,other,positive,low,1,0,0,low
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,neutral,medium,1,0,29,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,65,important
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,50,important
+"This is a complaint, I expected much better from you. Take your time.",customer_complaint,complaint,negative,low,1,0,59,important
+"I can't log in to my account, it shows an error.",login_issue,support,negative,high,1,0,52,important
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,medium,1,0,59,important
+Been waiting for a response since morning.,waiting_for_response,followup,neutral,medium,1,1,87,very_important
+Been still waiting for a response since morning.,waiting_for_response,followup,positive,medium,1,1,68,important
+seriously The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,47,normal
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+"Hi, I saw your page online, can you tell me more about your products? Whenever you get a chance is fine.",new_enquiry,sales,neutral,low,1,0,24,low
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,40,normal
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,24,low
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,44,normal
+Emergency! I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,99,critical
+"I'm still waiting, could you please respond?",waiting_for_response,followup,positive,medium,1,1,65,important
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,24,low
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,34,normal
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,22,low
+I need the GST invoice for accounting purposes.,invoice_request,finance,positive,low,1,0,25,normal
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+very The service I received yesterday was very poor.,service_issue,support,very_negative,medium,1,0,52,important
+Do you deliver to my area?,general_enquiry,other,positive,medium,1,0,6,low
+The service I received yesterday was very poor.,service_issue,support,negative,low,1,0,31,normal
+"Really appreciate your quick help, thank you! Whenever you get a chance is fine.",appreciation,other,positive,low,0,0,4,low
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,27,normal
+"I sent a message two days ago, follow up please.",followup_required,followup,positive,low,1,1,50,important
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,24,low
+I paid but the status still says pending.,payment_pending,finance,negative,low,1,0,80,very_important
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,21,low
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,medium,1,0,30,normal
+"Really appreciate your quick help, thank you!",appreciation,other,positive,medium,0,0,18,low
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,24,low
+"Emergency! Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,25,normal
+"This is critical, You haven't replied to any of my messages.",no_response_received,followup,negative,high,1,1,100,critical
+"I sent a message two days ago, any update please.",followup_required,followup,neutral,medium,1,1,55,important
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,medium,1,0,38,normal
+Can you please send the quotation for this order?,quotation_request,sales,positive,medium,1,0,16,low
+Please connect me with a manager right away.,manager_request,complaint,positive,medium,1,0,51,important
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,low,1,0,22,low
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,34,normal
+Is there any discount available for regular customers? Take your time.,discount_request,sales,neutral,low,1,0,12,low
+"Really appreciate your quick help, thank you!",appreciation,other,positive,medium,0,0,12,low
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,15,low
+Following up as a reminder on my order.,reminder,followup,positive,medium,1,1,42,normal
+I want to buy this product right now.,purchase_request,sales,neutral,medium,1,0,79,very_important
+"I'm still waiting, could you please respond?",waiting_for_response,followup,positive,medium,1,1,71,important
+"Please respond immediately, My account shows incorrect information.",account_issue,support,neutral,high,1,0,91,critical
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,8,low
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,58,important
+"very I want to escalate this issue, it's been ignored too long.",escalation,complaint,very_negative,high,1,0,97,critical
+"Great experience overall, thanks for the support. No rush at all.",appreciation,other,positive,low,0,0,0,low
+I have a suggestion to improve your product.,feedback,other,positive,low,1,0,0,low
+Thank you very much. Your service was excellent.,appreciation,other,positive,low,0,0,4,low
+I need this ASAP. extremely Nobody from your team has responded to me yet.,no_response_received,followup,very_negative,high,1,1,100,critical
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,52,important
+URGENT - really Nobody from your team has responded to me yet.,no_response_received,followup,very_negative,high,1,1,100,critical
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,medium,1,0,18,low
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,27,normal
+"This is critical, seriously I am extremely angry about how this was handled.",angry_customer,complaint,very_negative,high,1,0,100,critical
+The service I got today was really disappointing. No rush at all.,poor_service,complaint,negative,low,1,0,43,normal
+"This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,93,critical
+How much does the premium package cost?,price_enquiry,sales,positive,medium,1,0,26,normal
+How much does the premium package cost? Take your time.,price_enquiry,sales,positive,low,1,0,10,low
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,19,low
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,medium,1,0,33,normal
+Do you have availability for size medium?,availability_request,sales,positive,medium,1,0,20,low
+"I sent a message two days ago, please update please.",followup_required,followup,positive,medium,1,1,38,normal
+"Emergency! I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,100,critical
+Check out our new collection launching this weekend!,promotional_message,other,positive,low,1,0,0,low
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,positive,medium,1,0,20,low
+"follow up, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,56,important
+"any update, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,51,important
+really I'm facing a technical problem with the website checkout.,technical_issue,support,very_negative,medium,1,0,49,normal
+Can we schedule a demo of your product? Whenever you get a chance is fine.,demo_request,sales,neutral,low,1,0,20,low
+"Hello, is your business still active? I'm interested in your services. Take your time.",new_enquiry,sales,neutral,low,1,0,23,low
+I need a refund since the product was defective.,refund_request,finance,positive,medium,1,0,61,important
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,40,normal
+URGENT - extremely I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,100,critical
+Please let me know the status of my order.,status_request,followup,neutral,low,1,1,31,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,46,normal
+I would like to see a demo before purchasing. Whenever you get a chance is fine.,demo_request,sales,positive,low,1,0,8,low
+"I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,64,important
+"This is critical, I'm locked out of my account since morning.",login_issue,support,negative,high,1,0,100,critical
+"URGENT - Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,24,low
+extremely This item stopped working after two days. Take your time.,product_issue,support,very_negative,low,1,0,39,normal
+really The service I got today was really disappointing.,poor_service,complaint,very_negative,low,1,0,52,important
+I need the GST invoice for accounting purposes.,invoice_request,finance,positive,medium,1,0,31,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,66,important
+"I need this ASAP. My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,11,low
+"Alright, got it. Whenever you get a chance is fine.",no_action_required,other,neutral,low,0,0,8,low
+Been still waiting for a response since morning.,waiting_for_response,followup,neutral,low,1,1,66,important
+extremely The service has been going on for over a week now.,delayed_service,complaint,very_negative,medium,1,0,66,important
+Is there any discount available for regular customers? No rush at all.,discount_request,sales,positive,low,1,0,10,low
+"Exclusive festive sale starts tomorrow, don't miss out. Whenever you get a chance is fine.",promotional_message,other,neutral,low,1,0,9,low
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,17,low
+extremely I've experienced service again with my request.,delayed_service,complaint,very_negative,medium,1,0,60,important
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,61,important
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,21,low
+Can you tell me the quote for 10 units?,price_enquiry,sales,neutral,low,1,0,15,low
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,positive,medium,1,0,17,low
+"I'm still waiting, could you please respond?",waiting_for_response,followup,neutral,low,1,1,70,important
+seriously The service I received yesterday was very poor.,service_issue,support,very_negative,medium,1,0,55,important
+The product I received is damaged.,product_issue,support,negative,medium,1,0,36,normal
+My payment is showing as pending for 2 days now.,payment_pending,finance,negative,medium,1,0,79,very_important
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,23,low
+"I sent a message two days ago, please update please. Take your time.",followup_required,followup,positive,low,1,1,37,normal
+What are your working hours?,general_enquiry,other,positive,medium,1,0,16,low
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,55,important
+I paid but the status still says pending. Take your time.,payment_pending,finance,negative,low,1,0,86,very_important
+Emergency! There is a problem with my account details.,account_issue,support,neutral,high,1,0,93,critical
+"I need this ASAP. very I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,100,critical
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,low,1,0,24,low
+"I am ready to purchase, please share payment details.",purchase_request,sales,neutral,medium,1,0,50,important
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,23,low
+"Great experience overall, thanks for the support.",appreciation,other,positive,low,0,0,0,low
+very The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,55,important
+What is the quote of this item?,price_enquiry,sales,neutral,medium,1,0,25,normal
+extremely The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,46,normal
+"Please respond immediately, seriously I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,100,critical
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,25,normal
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,58,important
+really Why is my transaction still pending?,payment_pending,finance,very_negative,medium,1,0,59,important
+URGENT - The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,100,critical
+"My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,negative,medium,1,0,35,normal
+I need this ASAP. There is a problem with my account details.,account_issue,support,neutral,high,1,0,94,critical
+"Good morning, I wanted to know more about what you offer. Whenever you get a chance is fine.",new_enquiry,sales,neutral,low,1,0,23,low
+"I need this right now - seriously My payment failed, but the amount was deducted from my account.",payment_failed,finance,very_negative,high,1,0,100,critical
+I need a quotation for 50 pieces by tomorrow. Take your time.,quotation_request,sales,positive,low,1,0,10,low
+Check out our new collection launching this weekend!,promotional_message,other,positive,low,1,0,0,low
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,23,low
+Here's some feedback on the service I received. No rush at all.,feedback,other,neutral,low,1,0,14,low
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,32,normal
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+The product I received is damaged.,product_issue,support,negative,medium,1,0,42,normal
+Please let me know the status of my order.,status_request,followup,neutral,low,1,1,28,normal
+very My order number 4521 seems to be stuck in processing. No rush at all.,order_issue,support,very_negative,low,1,0,37,normal
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,medium,1,0,88,very_important
+Can you send me more photos of the product?,product_enquiry,sales,positive,low,1,0,10,low
+extremely My password reset link isn't working.,login_issue,support,very_negative,high,1,0,64,important
+Check out our new collection launching this weekend! Whenever you get a chance is fine.,promotional_message,other,positive,low,1,0,0,low
+really The service I got today was really disappointing.,poor_service,complaint,very_negative,medium,1,0,63,important
+Following up as a reminder on my order. Whenever you get a chance is fine.,reminder,followup,neutral,low,1,1,28,normal
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,39,normal
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,medium,1,0,32,normal
+very The app keeps crashing every time I open it.,technical_issue,support,very_negative,medium,1,0,46,normal
+very I placed an order yesterday. I haven't received it.,delivery_issue,support,very_negative,medium,1,0,44,normal
+My order was cancelled without any notice.,order_issue,support,negative,low,1,0,36,normal
+I experienced service from your support team.,poor_service,complaint,negative,medium,1,0,51,important
+"Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+Flat 50% off on all items today only.,promotional_message,other,positive,medium,1,0,16,low
+"seriously This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,very_negative,high,1,0,96,critical
+"Please respond immediately, Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+Please process my refund as soon as possible.,refund_request,finance,neutral,low,1,0,51,important
+Can you please send the quotation for this order?,quotation_request,sales,neutral,medium,1,0,32,normal
+Do you deliver to my area?,general_enquiry,other,positive,low,1,0,3,low
+What is the current status of my request?,status_request,followup,neutral,medium,1,1,36,normal
+This item stopped working after two days. Take your time.,product_issue,support,negative,low,1,0,25,normal
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,61,important
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,medium,1,0,39,normal
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,24,low
+Can I get a discount on this order?,discount_request,sales,neutral,low,1,0,24,low
+I see a duplicate transaction on my statement.,transaction_issue,finance,neutral,medium,1,0,50,important
+My payment is showing as pending for 2 days now. Take your time.,payment_pending,finance,negative,low,1,0,65,important
+"Alright, got it.",no_action_required,other,positive,low,0,0,6,low
+I need the GST invoice for accounting purposes. Whenever you get a chance is fine.,invoice_request,finance,neutral,low,1,0,29,normal
+seriously I placed an order yesterday. I haven't received it.,delivery_issue,support,very_negative,medium,1,0,56,important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,18,low
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,71,important
+How much does the premium package cost?,price_enquiry,sales,positive,medium,1,0,18,low
+I need a quote for 50 pieces by tomorrow. No rush at all.,quotation_request,sales,neutral,low,1,0,18,low
+My order was cancelled without any notice.,order_issue,support,negative,medium,1,0,45,normal
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,33,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,positive,low,1,0,15,low
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,medium,1,0,67,important
+"Is this item currently in stock, checking availability?",availability_request,sales,positive,medium,1,0,15,low
+"Sure, sounds good. No rush at all.",no_action_required,other,neutral,low,0,0,6,low
+My password reset link isn't working.,login_issue,support,negative,high,1,0,50,important
+extremely I am extremely angry about how this was handled.,angry_customer,complaint,very_negative,high,1,0,80,very_important
+I have a suggestion to improve your product.,feedback,other,positive,low,1,0,1,low
+really I've experienced service again with my request.,delayed_service,complaint,very_negative,medium,1,0,62,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,low,1,0,19,low
+Can I get a discount on this order?,discount_request,sales,neutral,low,1,0,23,low
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,14,low
+"I'm still waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,74,important
+"This is critical, There is a problem with my account details.",account_issue,support,positive,high,1,0,78,very_important
+"Just checking in, any update on my request? Whenever you get a chance is fine.",followup_required,followup,neutral,low,1,1,58,important
+very Why is my transaction still pending?,payment_pending,finance,very_negative,low,1,0,61,important
+"Please respond immediately, I need help updating my account settings.",account_issue,support,positive,high,1,0,76,very_important
+"Emergency! extremely My payment failed, but the amount was deducted from my account.",payment_failed,finance,very_negative,high,1,0,100,critical
+"extremely I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,73,important
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,33,normal
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,26,normal
+My account shows incorrect information.,account_issue,support,positive,high,1,0,36,normal
+"I need this ASAP. I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+"please update, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,53,important
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,29,normal
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,16,low
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,14,low
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+"follow up, I haven't heard back from anyone.",followup_required,followup,positive,medium,1,1,57,important
+What are the specifications of this item?,product_enquiry,sales,neutral,medium,1,0,28,normal
+I am still still waiting for a reply from your team.,waiting_for_response,followup,neutral,medium,1,1,73,important
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,medium,1,0,46,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,36,normal
+"Can I speak to the manager please, this is important. Take your time.",manager_request,complaint,positive,low,1,0,40,normal
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,65,important
+"Just checking in, any update on my request?",followup_required,followup,neutral,medium,1,1,48,normal
+"Great experience overall, thanks for the support.",appreciation,other,positive,low,0,0,0,low
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,50,important
+Do you offer pricing for bulk order?,bulk_order,sales,positive,medium,1,0,15,low
+"I need this right now - I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,26,normal
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,medium,0,0,22,low
+"follow up, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,68,important
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,24,low
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,26,normal
+I would like to request a refund for my cancelled order.,refund_request,finance,neutral,medium,1,0,71,important
+"very This is a complaint, I expected much better from you.",customer_complaint,complaint,very_negative,low,1,0,71,important
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,21,low
+What is the current status of my request?,status_request,followup,neutral,medium,1,1,50,important
+"This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,69,important
+What are your working hours? No rush at all.,general_enquiry,other,neutral,low,1,0,13,low
+"Really appreciate your quick help, thank you!",appreciation,other,positive,medium,0,0,17,low
+"very Payment did not go through, payment failed error shown.",payment_failed,finance,very_negative,high,1,0,100,critical
+Please share the quotation for the annual contract. No rush at all.,quotation_request,sales,positive,low,1,0,14,low
+Thank you very much. Your service was excellent.,appreciation,other,positive,low,0,0,3,low
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,low,1,0,33,normal
+Where is your office located? No rush at all.,general_enquiry,other,neutral,low,1,0,11,low
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,medium,1,0,27,normal
+Flat 50% off on all items today only.,promotional_message,other,positive,medium,1,0,15,low
+What is the price of this item?,price_enquiry,sales,neutral,medium,1,0,25,normal
+"I am ready to buy, please share payment details.",purchase_request,sales,positive,medium,1,0,35,normal
+seriously I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,77,very_important
+Emergency! I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+I need a refund since the product was defective.,refund_request,finance,neutral,medium,1,0,60,important
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,66,important
+I want to buy this product right now.,purchase_request,sales,positive,medium,1,0,68,important
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,medium,1,0,48,normal
+URGENT - I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+Please confirm availability before I place the order.,availability_request,sales,neutral,medium,1,0,32,normal
+seriously This service is really affecting my business.,delayed_service,complaint,very_negative,low,1,0,54,important
+"My order hasn't arrived yet, it was supposed to reach yesterday. Take your time.",delivery_issue,support,negative,low,1,0,28,normal
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,60,important
+Your technician did not complete the installation properly.,service_issue,support,negative,medium,1,0,44,normal
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,58,important
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,49,normal
+Is there any discount available for regular customers?,discount_request,sales,positive,medium,1,0,20,low
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,11,low
+I need this ASAP. There is a problem with my account details.,account_issue,support,neutral,high,1,0,86,very_important
+seriously My order number 4521 seems to be stuck in processing.,order_issue,support,very_negative,medium,1,0,50,important
+really I received the wrong product in my order.,product_issue,support,very_negative,medium,1,0,45,normal
+Emergency! extremely Please escalate this to your senior team immediately.,escalation,complaint,very_negative,high,1,0,100,critical
+really I received the wrong product in my order. Take your time.,product_issue,support,very_negative,low,1,0,43,normal
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,medium,0,0,21,low
+I need the GST invoice for accounting purposes. Whenever you get a chance is fine.,invoice_request,finance,positive,low,1,0,21,low
+Check out our new collection launching this weekend!,promotional_message,other,positive,medium,1,0,18,low
+There is a problem with my account details.,account_issue,support,positive,high,1,0,34,normal
+I need the GST invoice for accounting purposes. No rush at all.,invoice_request,finance,positive,low,1,0,25,normal
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,medium,1,0,22,low
+seriously I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,85,very_important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,18,low
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,medium,1,0,14,low
+I am still still waiting for a reply from your team. No rush at all.,waiting_for_response,followup,neutral,low,1,1,56,important
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,56,important
+"This is critical, extremely My payment failed, but the amount was deducted from my account.",payment_failed,finance,very_negative,high,1,0,100,critical
+Can you tell me the price for 10 units? Take your time.,price_enquiry,sales,positive,low,1,0,14,low
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,24,low
+This service is really affecting my business.,delayed_service,complaint,negative,low,1,0,39,normal
+What are your working hours?,general_enquiry,other,positive,medium,1,0,18,low
+"This is critical, I need help updating my account settings.",account_issue,support,neutral,high,1,0,96,critical
+The product I received is damaged.,product_issue,support,negative,medium,1,0,41,normal
+very The service appointment was not handled well.,service_issue,support,very_negative,medium,1,0,49,normal
+"I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,88,very_important
+What are the specifications of this item?,product_enquiry,sales,neutral,medium,1,0,29,normal
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,21,low
+I would like to see a demo before purchasing.,demo_request,sales,neutral,medium,1,0,32,normal
+seriously My order number 4521 seems to be stuck in processing.,order_issue,support,very_negative,medium,1,0,54,important
+extremely I am extremely angry about how this was handled.,angry_customer,complaint,very_negative,high,1,0,77,very_important
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,40,normal
+The service I got today was really disappointing.,poor_service,complaint,negative,medium,1,0,54,important
+really I am extremely angry about how this was handled.,angry_customer,complaint,very_negative,high,1,0,78,very_important
+Where is your office located?,general_enquiry,other,positive,medium,1,0,14,low
+I'm facing a technical problem with the website checkout.,technical_issue,support,negative,medium,1,0,41,normal
+Thank you very much. Your service was excellent.,appreciation,other,positive,low,0,0,0,low
+"very This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,very_negative,high,1,0,96,critical
+"really I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,80,very_important
+Do you offer pricing for bulk order?,bulk_order,sales,positive,low,1,0,13,low
+really My payment is showing as pending for 2 days now. Take your time.,payment_pending,finance,very_negative,low,1,0,75,very_important
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,22,low
+seriously Please escalate this to your senior team immediately.,escalation,complaint,very_negative,high,1,0,100,critical
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,46,normal
+Please share the quotation for the annual contract.,quotation_request,sales,neutral,medium,1,0,31,normal
+"This is critical, My account shows incorrect information.",account_issue,support,positive,high,1,0,83,very_important
+Do you have availability for size medium?,availability_request,sales,neutral,low,1,0,19,low
+"I need this ASAP. seriously Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,very_negative,high,1,0,100,critical
+There is an issue with the items in my order.,order_issue,support,negative,low,1,0,25,normal
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,medium,1,0,47,normal
+Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+What are your working hours? Whenever you get a chance is fine.,general_enquiry,other,neutral,low,1,0,12,low
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,medium,1,0,49,normal
+I need this right now - I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,33,normal
+"Please respond immediately, This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,100,critical
+I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,55,important
+I have a suggestion to improve your product. No rush at all.,feedback,other,neutral,low,1,0,11,low
+I am still still waiting for a reply from your team.,waiting_for_response,followup,neutral,medium,1,1,65,important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,45,normal
+"Please respond immediately, My account shows incorrect information.",account_issue,support,neutral,high,1,0,87,very_important
+Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,82,very_important
+"This is critical, seriously I already paid for this but there's no confirmation of my order.",money_deducted,finance,very_negative,high,1,0,100,critical
+I would like to request a refund for my cancelled order. No rush at all.,refund_request,finance,neutral,low,1,0,49,normal
+Emergency! I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,100,critical
+"Please respond immediately, really This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,very_negative,high,1,0,100,critical
+Can you tell me the price for 10 units?,price_enquiry,sales,positive,medium,1,0,18,low
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,58,important
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,68,important
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,81,very_important
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,49,normal
+What is the quote of this item?,price_enquiry,sales,neutral,medium,1,0,31,normal
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,49,normal
+Can we schedule a demo of your product?,demo_request,sales,positive,medium,1,0,21,low
+"URGENT - really Money was deducted twice for the same order, please check urgently.",money_deducted,finance,very_negative,high,1,0,100,critical
+The delivery is delayed and nobody informed me. Take your time.,delivery_issue,support,negative,low,1,0,25,normal
+extremely There is an issue with the items in my order.,order_issue,support,very_negative,medium,1,0,45,normal
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,19,low
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,26,normal
+"Please respond immediately, I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,medium,1,0,26,normal
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,24,low
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,medium,1,0,50,important
+Do you have this product in blue color? No rush at all.,product_enquiry,sales,neutral,low,1,0,14,low
+Please connect me with a manager right away.,manager_request,complaint,neutral,low,1,0,49,normal
+"I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,71,important
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,medium,1,0,40,normal
+URGENT - The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,100,critical
+seriously I already paid for this but there's no confirmation of my order.,money_deducted,finance,very_negative,high,1,0,100,critical
+I would like to request a refund for my cancelled order.,refund_request,finance,neutral,medium,1,0,70,important
+Please connect me with a manager right away.,manager_request,complaint,positive,low,1,0,47,normal
+The product I received is damaged.,product_issue,support,negative,medium,1,0,37,normal
+I need a refund since the product was defective. Whenever you get a chance is fine.,refund_request,finance,neutral,low,1,0,58,important
+seriously Please escalate this to your senior team immediately.,escalation,complaint,very_negative,high,1,0,100,critical
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,22,low
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,62,important
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,48,normal
+The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,68,important
+"URGENT - My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+"This is critical, I'm locked out of my account since morning.",login_issue,support,negative,high,1,0,94,critical
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,29,normal
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,16,low
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,low,1,0,67,important
+I need this right now - I need help updating my account settings.,account_issue,support,neutral,high,1,0,93,critical
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,49,normal
+What is the current status of my request?,status_request,followup,positive,medium,1,1,31,normal
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,39,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,25,normal
+"I sent a message two days ago, follow up please.",followup_required,followup,neutral,medium,1,1,51,important
+I need a refund since the product was defective.,refund_request,finance,neutral,low,1,0,53,important
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,45,normal
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,low,1,0,17,low
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,29,normal
+There is an issue with the items in my order.,order_issue,support,negative,medium,1,0,44,normal
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+What are your working hours?,general_enquiry,other,neutral,medium,1,0,18,low
+"I am ready to purchase, please share payment details.",purchase_request,sales,neutral,medium,1,0,47,normal
+"Really appreciate your quick help, thank you! Take your time.",appreciation,other,positive,low,0,0,0,low
+"Please respond immediately, This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,100,critical
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,21,low
+My account shows incorrect information.,account_issue,support,neutral,high,1,0,51,important
+I would like to see a demo before purchasing. Take your time.,demo_request,sales,neutral,low,1,0,13,low
+"Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,37,normal
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,low,1,0,19,low
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,24,low
+I want to purchase this product right now. Take your time.,purchase_request,sales,positive,low,1,0,57,important
+I am extremely angry about how this was handled.,angry_customer,complaint,negative,high,1,0,62,important
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,14,low
+I experienced service from your support team. Whenever you get a chance is fine.,poor_service,complaint,negative,low,1,0,38,normal
+I want to purchase this product right now. No rush at all.,purchase_request,sales,neutral,low,1,0,66,important
+"I am ready to buy, please share payment details.",purchase_request,sales,neutral,medium,1,0,54,important
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,31,normal
+I need the GST invoice for accounting purposes.,invoice_request,finance,positive,medium,1,0,38,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,59,important
+How much does the premium package cost?,price_enquiry,sales,neutral,medium,1,0,25,normal
+"Please confirm, I would like to buy 2 units.",purchase_request,sales,positive,low,1,0,15,low
+"Alright, got it.",no_action_required,other,positive,medium,0,0,10,low
+"Please respond immediately, I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,21,low
+I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,54,important
+"any update, I haven't heard back from anyone.",followup_required,followup,positive,medium,1,1,45,normal
+Can you tell me the price for 10 units?,price_enquiry,sales,neutral,low,1,0,23,low
+I need this right now - Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,100,critical
+There is an issue with the items in my order.,order_issue,support,negative,medium,1,0,43,normal
+Your technician did not complete the installation properly.,service_issue,support,negative,medium,1,0,35,normal
+Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,74,important
+really This item stopped working after two days.,product_issue,support,very_negative,medium,1,0,52,important
+This is the second time I've faced service from you.,poor_service,complaint,negative,medium,1,0,58,important
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,24,low
+I received the wrong product in my order.,product_issue,support,negative,low,1,0,35,normal
+You haven't replied to any of my messages.,no_response_received,followup,negative,high,1,1,66,important
+Please process my refund as soon as possible.,refund_request,finance,neutral,low,1,0,60,important
+really There is an issue with the items in my order.,order_issue,support,very_negative,medium,1,0,51,important
+"I'm still waiting, could you please respond?",waiting_for_response,followup,positive,medium,1,1,62,important
+Do you have this product in blue color? Whenever you get a chance is fine.,product_enquiry,sales,neutral,low,1,0,18,low
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,72,important
+I would like to see a demo before purchasing.,demo_request,sales,neutral,low,1,0,14,low
+Please arrange a demo call this week. Take your time.,demo_request,sales,positive,low,1,0,11,low
+"I need this ASAP. My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,39,normal
+"My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,30,normal
+What is the price of this item?,price_enquiry,sales,neutral,medium,1,0,30,normal
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,positive,medium,1,0,13,low
+Can you update me on where things stand? Take your time.,status_request,followup,positive,low,1,1,28,normal
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,low,1,0,10,low
+My account shows incorrect information.,account_issue,support,positive,high,1,0,38,normal
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,low,1,0,66,important
+"Get a free loan approved instantly, reply YES.",spam,other,positive,medium,0,0,13,low
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,low,1,0,9,low
+really I am very unhappy with the service I received.,customer_complaint,complaint,very_negative,medium,1,0,68,important
+Please connect me with a manager right away.,manager_request,complaint,positive,medium,1,0,52,important
+I would like to see a demo before purchasing.,demo_request,sales,neutral,medium,1,0,33,normal
+"very The product isn't working as expected, please help.",technical_issue,support,very_negative,medium,1,0,52,important
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,25,normal
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,14,low
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,medium,1,0,88,very_important
+Check out our new collection launching this weekend!,promotional_message,other,neutral,medium,1,0,16,low
+URGENT - My password reset link isn't working.,login_issue,support,negative,high,1,0,100,critical
+very The app keeps crashing every time I open it.,technical_issue,support,very_negative,low,1,0,45,normal
+"I sent a message two days ago, follow up please.",followup_required,followup,neutral,low,1,1,40,normal
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,26,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,neutral,medium,1,0,48,normal
+"Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+"Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,53,important
+My account shows incorrect information.,account_issue,support,neutral,high,1,0,49,normal
+Where is your office located?,general_enquiry,other,neutral,medium,1,0,24,low
+I see a duplicate transaction on my statement.,transaction_issue,finance,neutral,low,1,0,36,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,7,low
+"Exclusive festive sale starts tomorrow, don't miss out. Take your time.",promotional_message,other,positive,low,1,0,8,low
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,56,important
+really I'm facing a technical problem with the website checkout. No rush at all.,technical_issue,support,very_negative,low,1,0,46,normal
+"Emergency! extremely I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,100,critical
+This item stopped working after two days.,product_issue,support,negative,medium,1,0,46,normal
+I need a refund since the product was defective.,refund_request,finance,neutral,medium,1,0,64,important
+My order was cancelled without any notice.,order_issue,support,negative,medium,1,0,44,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,medium,1,0,36,normal
+Please confirm availability before I place the order.,availability_request,sales,positive,medium,1,0,18,low
+My account shows incorrect information.,account_issue,support,positive,high,1,0,31,normal
+Please arrange a demo call this week.,demo_request,sales,positive,medium,1,0,22,low
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,22,low
+"Earn money fast from home, limited offer, click now.",spam,other,positive,medium,0,0,14,low
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,low,1,0,41,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,medium,1,0,38,normal
+"any update, I haven't heard back from anyone. Whenever you get a chance is fine.",followup_required,followup,neutral,low,1,1,55,important
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,15,low
+Check out our new collection launching this weekend!,promotional_message,other,neutral,medium,1,0,19,low
+There is a mismatch in my transaction history.,transaction_issue,finance,neutral,low,1,0,30,normal
+"I need this ASAP. Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+"This is critical, I'm locked out of my account since morning.",login_issue,support,negative,high,1,0,100,critical
+Can you tell me the quote for 10 units?,price_enquiry,sales,neutral,medium,1,0,33,normal
+really I experienced service from your support team. Take your time.,poor_service,complaint,very_negative,low,1,0,51,important
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,23,low
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,49,normal
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,34,normal
+"Good morning, I wanted to know more about what you offer. Whenever you get a chance is fine.",new_enquiry,sales,neutral,low,1,0,20,low
+"I want to escalate this issue, it's been ignored too long.",escalation,complaint,negative,high,1,0,90,critical
+What is the price of this item? No rush at all.,price_enquiry,sales,neutral,low,1,0,21,low
+The product I received is damaged.,product_issue,support,negative,medium,1,0,42,normal
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,77,very_important
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,56,important
+I've experienced service again with my request.,delayed_service,complaint,negative,medium,1,0,57,important
+seriously You haven't replied to any of my messages.,no_response_received,followup,very_negative,high,1,1,91,critical
+very I am very unhappy with the service I received.,customer_complaint,complaint,very_negative,medium,1,0,66,important
+"Please respond immediately, extremely Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,very_negative,high,1,0,100,critical
+"extremely This is a complaint, I expected much better from you.",customer_complaint,complaint,very_negative,low,1,0,69,important
+Do you have this product in blue color?,product_enquiry,sales,positive,low,1,0,13,low
+You haven't replied to any of my messages.,no_response_received,followup,negative,high,1,1,71,important
+I experienced service from your support team.,poor_service,complaint,negative,medium,1,0,50,important
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,61,important
+This service is really affecting my business.,delayed_service,complaint,negative,medium,1,0,56,important
+"This is a complaint, I expected much better from you.",customer_complaint,complaint,negative,medium,1,0,74,important
+"Money was deducted twice for the same order, please check urgently.",money_deducted,finance,negative,high,1,0,100,critical
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,68,important
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,14,low
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,neutral,low,1,0,21,low
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,neutral,medium,1,0,25,normal
+There is an issue with the items in my order.,order_issue,support,negative,medium,1,0,38,normal
+What is the quote of this item?,price_enquiry,sales,neutral,medium,1,0,34,normal
+really My payment is showing as pending for 2 days now.,payment_pending,finance,very_negative,low,1,0,71,important
+very I experienced service from your support team.,poor_service,complaint,very_negative,low,1,0,49,normal
+My account shows incorrect information.,account_issue,support,positive,high,1,0,33,normal
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,35,normal
+Your technician did not complete the installation properly. Take your time.,service_issue,support,negative,low,1,0,31,normal
+seriously I've experienced service again with my request.,delayed_service,complaint,very_negative,medium,1,0,65,important
+Can you please send me the invoice for my last order?,invoice_request,finance,neutral,medium,1,0,46,normal
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,neutral,medium,1,0,34,normal
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,low,1,0,74,important
+"Great experience overall, thanks for the support.",appreciation,other,positive,low,0,0,0,low
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,low,1,0,36,normal
+Is there any discount available for regular customers? Take your time.,discount_request,sales,neutral,low,1,0,18,low
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,33,normal
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,41,normal
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,neutral,medium,1,0,31,normal
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,low,1,0,45,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,neutral,medium,1,0,49,normal
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,9,low
+Where is your office located?,general_enquiry,other,positive,medium,1,0,17,low
+URGENT - My account shows incorrect information.,account_issue,support,neutral,high,1,0,90,critical
+Can you please send the quotation for this order?,quotation_request,sales,neutral,low,1,0,16,low
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,41,normal
+URGENT - Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+"any update, I haven't heard back from anyone.",followup_required,followup,neutral,low,1,1,43,normal
+"Earn money fast from home, limited offer, click now. No rush at all.",spam,other,neutral,low,0,0,11,low
+seriously The service appointment was not handled well.,service_issue,support,very_negative,low,1,0,41,normal
+Been waiting for a response since morning. No rush at all.,waiting_for_response,followup,neutral,low,1,1,70,important
+Can I get a discount on this order? Take your time.,discount_request,sales,neutral,low,1,0,17,low
+Been waiting for a response since morning.,waiting_for_response,followup,positive,medium,1,1,77,very_important
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,medium,1,0,79,very_important
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,44,normal
+Can you send me more photos of the product?,product_enquiry,sales,positive,medium,1,0,21,low
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,27,normal
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,positive,medium,1,0,15,low
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,neutral,medium,1,0,33,normal
+"Is this item currently in stock, checking availability? Take your time.",availability_request,sales,neutral,low,1,0,16,low
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,neutral,medium,1,0,29,normal
+Can I get a discount on this order?,discount_request,sales,neutral,low,1,0,12,low
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,medium,1,0,32,normal
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,neutral,medium,1,0,26,normal
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,positive,low,1,0,0,low
+Following up as a reminder on my order.,reminder,followup,positive,low,1,1,19,low
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,55,important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,45,normal
+"Get a free loan approved instantly, reply YES.",spam,other,positive,medium,0,0,14,low
+"I sent a message two days ago, follow up please.",followup_required,followup,neutral,medium,1,1,63,important
+"any update, I haven't heard back from anyone. No rush at all.",followup_required,followup,neutral,low,1,1,35,normal
+I need this ASAP. There is a problem with my account details.,account_issue,support,neutral,high,1,0,89,very_important
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,78,very_important
+I want to talk to your manager about this issue.,manager_request,complaint,positive,medium,1,0,52,important
+I have a suggestion to improve your product.,feedback,other,neutral,low,1,0,8,low
+I need this ASAP. The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,100,critical
+I have a suggestion to improve your product.,feedback,other,neutral,medium,1,0,20,low
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,medium,1,0,37,normal
+"Earn money fast from home, limited offer, click now.",spam,other,neutral,medium,0,0,21,low
+Can we schedule a demo of your product?,demo_request,sales,positive,medium,1,0,26,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,28,normal
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,medium,1,0,32,normal
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,positive,low,1,0,6,low
+I have a suggestion to improve your product. No rush at all.,feedback,other,positive,low,1,0,0,low
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,neutral,medium,1,0,23,low
+"This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,87,very_important
+I would like to request a refund for my cancelled order.,refund_request,finance,neutral,medium,1,0,68,important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,8,low
+Can you update me on where things stand?,status_request,followup,neutral,low,1,1,43,normal
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,37,normal
+Please connect me with a manager right away.,manager_request,complaint,neutral,low,1,0,52,important
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,19,low
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,30,normal
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,20,low
+Do you have availability for size medium?,availability_request,sales,positive,medium,1,0,22,low
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,15,low
+"really I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,71,important
+"I sent a message two days ago, follow up please. Take your time.",followup_required,followup,positive,low,1,1,28,normal
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,medium,1,0,36,normal
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,48,normal
+I need the GST invoice for accounting purposes. No rush at all.,invoice_request,finance,positive,low,1,0,23,low
+very The service has been going on for over a week now.,delayed_service,complaint,very_negative,medium,1,0,67,important
+"seriously My order hasn't arrived yet, it was supposed to reach yesterday.",delivery_issue,support,very_negative,medium,1,0,51,important
+I need this ASAP. My account shows incorrect information.,account_issue,support,neutral,high,1,0,90,critical
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,14,low
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,24,low
+Emergency! seriously You haven't replied to any of my messages.,no_response_received,followup,very_negative,high,1,1,100,critical
+I paid but the status still says pending.,payment_pending,finance,negative,low,1,0,88,very_important
+Please confirm availability before I place the order.,availability_request,sales,neutral,medium,1,0,28,normal
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,positive,low,1,0,0,low
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,medium,1,0,71,important
+Please let me know the status of my order.,status_request,followup,positive,low,1,1,22,low
+We need a bulk order of 500 units for our store. No rush at all.,bulk_order,sales,neutral,low,1,0,18,low
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,positive,medium,1,0,26,normal
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,24,low
+Can you please send the quote for this order?,quotation_request,sales,neutral,medium,1,0,34,normal
+"Great experience overall, thanks for the support. Take your time.",appreciation,other,positive,low,0,0,0,low
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,41,normal
+I need this ASAP. seriously I tried to pay but it shows payment failed on my end.,payment_failed,finance,very_negative,high,1,0,100,critical
+Your technician did not complete the installation properly.,service_issue,support,negative,medium,1,0,37,normal
+I need this right now - Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,100,critical
+What is the current status of my request?,status_request,followup,neutral,medium,1,1,39,normal
+My transaction failed but I was charged twice.,transaction_issue,finance,neutral,medium,1,0,87,very_important
+"Great experience overall, thanks for the support.",appreciation,other,positive,medium,0,0,11,low
+"really Money was deducted twice for the same order, please check urgently.",money_deducted,finance,very_negative,high,1,0,100,critical
+I need a refund since the product was defective. Take your time.,refund_request,finance,positive,low,1,0,46,normal
+"Emergency! This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,negative,high,1,0,100,critical
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,medium,1,0,20,low
+Where is your office located?,general_enquiry,other,positive,medium,1,0,14,low
+What is the price of this item?,price_enquiry,sales,positive,medium,1,0,18,low
+Please share the quotation for the annual contract.,quotation_request,sales,neutral,medium,1,0,32,normal
+very I experienced service from your support team.,poor_service,complaint,very_negative,low,1,0,52,important
+What is the quote of this item? Whenever you get a chance is fine.,price_enquiry,sales,neutral,low,1,0,17,low
+The service I got today was really disappointing.,poor_service,complaint,negative,medium,1,0,54,important
+"This is critical, There is a problem with my account details.",account_issue,support,neutral,high,1,0,85,very_important
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,medium,1,0,61,important
+"Emergency! I am furious, nobody has helped me for days.",angry_customer,complaint,negative,high,1,0,100,critical
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,43,normal
+I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,77,very_important
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,20,low
+"Earn money fast from home, limited offer, click now. Whenever you get a chance is fine.",spam,other,neutral,low,0,0,6,low
+"Get a free loan approved instantly, reply YES.",spam,other,positive,low,0,0,0,low
+I need help updating my account settings.,account_issue,support,neutral,high,1,0,42,normal
+My transaction failed but I was charged twice. No rush at all.,transaction_issue,finance,positive,low,1,0,63,important
+Please share the quote for the annual contract.,quotation_request,sales,positive,low,1,0,15,low
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,low,1,0,41,normal
+Flat 50% off on all items today only.,promotional_message,other,positive,low,1,0,0,low
+There is a problem with my account details.,account_issue,support,positive,high,1,0,36,normal
+Please share the quote for the annual contract. Whenever you get a chance is fine.,quotation_request,sales,neutral,low,1,0,18,low
+"very This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,very_negative,high,1,0,77,very_important
+Do you deliver to my area?,general_enquiry,other,positive,medium,1,0,8,low
+"Just checking in, follow up on my request?",followup_required,followup,neutral,medium,1,1,44,normal
+I am extremely angry about how this was handled.,angry_customer,complaint,negative,high,1,0,72,important
+very I am very unhappy with the service I received.,customer_complaint,complaint,very_negative,low,1,0,51,important
+Please arrange a demo call this week.,demo_request,sales,neutral,low,1,0,17,low
+extremely I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,77,very_important
+Following up as a reminder on my order.,reminder,followup,neutral,medium,1,1,54,important
+Been waiting for a response since morning.,waiting_for_response,followup,neutral,medium,1,1,76,very_important
+I received the wrong product in my order.,product_issue,support,negative,medium,1,0,43,normal
+What is the current status of my request?,status_request,followup,neutral,medium,1,1,44,normal
+I see a duplicate transaction on my statement. No rush at all.,transaction_issue,finance,neutral,low,1,0,34,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,24,low
+"extremely I am furious, nobody has helped me for days.",angry_customer,complaint,very_negative,high,1,0,71,important
+Can you send me more photos of the product?,product_enquiry,sales,neutral,low,1,0,13,low
+I want to buy this product right now.,purchase_request,sales,neutral,medium,1,0,68,important
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,69,important
+"I sent a message two days ago, please update please. Take your time.",followup_required,followup,positive,low,1,1,37,normal
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,61,important
+Do you have availability for size medium?,availability_request,sales,neutral,low,1,0,19,low
+"Can I speak to the manager please, this is important. Take your time.",manager_request,complaint,neutral,low,1,0,55,important
+"Emergency! Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+I need a refund since the product was defective.,refund_request,finance,positive,low,1,0,53,important
+"I am ready to buy, please share payment details.",purchase_request,sales,neutral,low,1,0,36,normal
+"Okay, noted, thanks.",no_action_required,other,neutral,medium,0,0,19,low
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,low,1,0,55,important
+Thank you very much. Your service was excellent.,appreciation,other,positive,medium,0,0,17,low
+"Emergency! seriously I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,100,critical
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,low,1,0,23,low
+My payment is showing as pending for 2 days now.,payment_pending,finance,negative,low,1,0,59,important
+Please share the invoice copy for order 4521.,invoice_request,finance,neutral,low,1,0,39,normal
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,54,important
+The app keeps crashing every time I open it.,technical_issue,support,negative,low,1,0,27,normal
+"Please respond immediately, I am extremely angry about how this was handled.",angry_customer,complaint,negative,high,1,0,100,critical
+"Please respond immediately, really Payment did not go through, payment failed error shown.",payment_failed,finance,very_negative,high,1,0,100,critical
+"I am ready to purchase, please share payment details.",purchase_request,sales,neutral,low,1,0,36,normal
+Please let me know the status of my order. Whenever you get a chance is fine.,status_request,followup,neutral,low,1,1,36,normal
+"I need this right now - Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,19,low
+I want to talk to your manager about this issue.,manager_request,complaint,positive,medium,1,0,54,important
+Just a gentle reminder about my pending request.,reminder,followup,positive,medium,1,1,27,normal
+The delivery is delayed and nobody informed me. Whenever you get a chance is fine.,delivery_issue,support,negative,low,1,0,32,normal
+"Alright, got it.",no_action_required,other,neutral,medium,0,0,23,low
+Please process my refund as soon as possible.,refund_request,finance,neutral,medium,1,0,59,important
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,57,important
+I need this ASAP. I need help updating my account settings.,account_issue,support,positive,high,1,0,78,very_important
+Do you offer pricing for bulk order?,bulk_order,sales,positive,medium,1,0,17,low
+Can we schedule a demo of your product?,demo_request,sales,neutral,medium,1,0,23,low
+"I'm waiting, could you please respond? Whenever you get a chance is fine.",waiting_for_response,followup,neutral,low,1,1,75,very_important
+"Sure, sounds good. Whenever you get a chance is fine.",no_action_required,other,neutral,low,0,0,16,low
+I need this ASAP. extremely I'm locked out of my account since morning.,login_issue,support,very_negative,high,1,0,100,critical
+I need this right now - I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+Why is my transaction still pending? Take your time.,payment_pending,finance,negative,low,1,0,42,normal
+Can we schedule a demo of your product?,demo_request,sales,positive,medium,1,0,22,low
+The app keeps crashing every time I open it.,technical_issue,support,negative,low,1,0,36,normal
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,positive,medium,1,0,15,low
+"Please confirm, I would like to buy 2 units.",purchase_request,sales,neutral,medium,1,0,29,normal
+Here's some feedback on the service I received.,feedback,other,neutral,medium,1,0,24,low
+extremely I received the wrong product in my order.,product_issue,support,very_negative,low,1,0,36,normal
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,23,low
+The service appointment was not handled well.,service_issue,support,negative,medium,1,0,34,normal
+"URGENT - Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+I want to buy this product right now.,purchase_request,sales,neutral,medium,1,0,68,important
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,57,important
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,low,1,0,51,important
+"This needs to be escalated, I'm not satisfied with the response.",escalation,complaint,negative,high,1,0,83,very_important
+Can you please send the quote for this order?,quotation_request,sales,positive,medium,1,0,24,low
+Where is your office located?,general_enquiry,other,neutral,medium,1,0,17,low
+What is the price of this item?,price_enquiry,sales,neutral,medium,1,0,23,low
+The delivery is delayed and nobody informed me. Whenever you get a chance is fine.,delivery_issue,support,negative,low,1,0,29,normal
+"Earn money fast from home, limited offer, click now.",spam,other,positive,medium,0,0,13,low
+I am still still waiting for a reply from your team. Take your time.,waiting_for_response,followup,neutral,low,1,1,57,important
+Can you tell me the price for 10 units?,price_enquiry,sales,neutral,low,1,0,24,low
+extremely The app keeps crashing every time I open it.,technical_issue,support,very_negative,low,1,0,41,normal
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,positive,medium,1,0,25,normal
+The service I got today was really disappointing.,poor_service,complaint,negative,medium,1,0,46,normal
+Do you deliver to my area?,general_enquiry,other,positive,medium,1,0,9,low
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,19,low
+very I placed an order yesterday. I haven't received it.,delivery_issue,support,very_negative,medium,1,0,46,normal
+I need the GST invoice for accounting purposes.,invoice_request,finance,neutral,medium,1,0,44,normal
+"Just checking in, any update on my request?",followup_required,followup,neutral,medium,1,1,54,important
+I am still waiting for a reply from your team.,waiting_for_response,followup,neutral,medium,1,1,82,very_important
+What are the specifications of this item?,product_enquiry,sales,neutral,medium,1,0,25,normal
+really The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,56,important
+"Hi, I saw your page online, can you tell me more about your products?",new_enquiry,sales,positive,medium,1,0,22,low
+"I'm still waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,86,very_important
+Please connect me with a manager right away.,manager_request,complaint,positive,medium,1,0,53,important
+I'm locked out of my account since morning.,login_issue,support,negative,high,1,0,57,important
+"I sent a message two days ago, please update please.",followup_required,followup,positive,medium,1,1,36,normal
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,medium,1,0,33,normal
+My transaction failed but I was charged twice. Take your time.,transaction_issue,finance,positive,low,1,0,70,important
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,53,important
+"Please respond immediately, I have contacted you three times and nobody is responding.",no_response_received,followup,negative,high,1,1,100,critical
+Please share the invoice copy for order 4521.,invoice_request,finance,positive,medium,1,0,40,normal
+I need a quote for 50 pieces by tomorrow.,quotation_request,sales,neutral,low,1,0,17,low
+Can you send me more photos of the product?,product_enquiry,sales,neutral,low,1,0,17,low
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,33,normal
+"Sure, sounds good.",no_action_required,other,positive,medium,0,0,18,low
+"Please confirm, I would like to purchase 2 units.",purchase_request,sales,positive,medium,1,0,14,low
+This service is really affecting my business.,delayed_service,complaint,negative,low,1,0,37,normal
+I paid but the status still says pending. No rush at all.,payment_pending,finance,negative,low,1,0,84,very_important
+extremely Why is my transaction still pending?,payment_pending,finance,very_negative,medium,1,0,61,important
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,low,1,0,23,low
+What is the current status of my request?,status_request,followup,neutral,medium,1,1,54,important
+This is a reminder regarding my earlier message.,reminder,followup,neutral,low,1,1,33,normal
+"I can't log in to my account, it shows an error.",login_issue,support,negative,high,1,0,50,important
+What are the specifications of this item?,product_enquiry,sales,neutral,medium,1,0,24,low
+extremely The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,medium,1,0,45,normal
+"I am ready to purchase, please share payment details.",purchase_request,sales,neutral,medium,1,0,45,normal
+"Okay, noted, thanks.",no_action_required,other,neutral,medium,0,0,24,low
+seriously I am very unhappy with the service I received. Take your time.,customer_complaint,complaint,very_negative,low,1,0,57,important
+I have a suggestion to improve your product.,feedback,other,neutral,medium,1,0,22,low
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,39,normal
+I need a quote for 50 pieces by tomorrow. Take your time.,quotation_request,sales,positive,low,1,0,14,low
+"I need this right now - Sir, I paid ₹5,000 but my order is still not confirmed.",money_deducted,finance,negative,high,1,0,100,critical
+"Really appreciate your quick help, thank you! Take your time.",appreciation,other,positive,low,0,0,0,low
+I experienced service from your support team.,poor_service,complaint,negative,medium,1,0,47,normal
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,11,low
+"This is critical, I am extremely angry about how this was handled.",angry_customer,complaint,negative,high,1,0,100,critical
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,neutral,low,1,0,17,low
+The service has been going on for over a week now.,delayed_service,complaint,negative,medium,1,0,48,normal
+"Sure, sounds good.",no_action_required,other,neutral,medium,0,0,14,low
+This service is really affecting my business.,delayed_service,complaint,negative,medium,1,0,48,normal
+Please let me know the status of my order. Take your time.,status_request,followup,positive,low,1,1,39,normal
+This is the second time I've faced service from you. Whenever you get a chance is fine.,poor_service,complaint,negative,low,1,0,37,normal
+"seriously I can't log in to my account, it shows an error.",login_issue,support,very_negative,high,1,0,70,important
+"Please respond immediately, very This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,very_negative,high,1,0,100,critical
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,26,normal
+I would like to see a demo before purchasing.,demo_request,sales,positive,medium,1,0,16,low
+"Sure, sounds good.",no_action_required,other,positive,medium,0,0,18,low
+Emergency! My password reset link isn't working.,login_issue,support,negative,high,1,0,100,critical
+"The product isn't working as expected, please help.",technical_issue,support,negative,low,1,0,36,normal
+I want to buy this product right now.,purchase_request,sales,neutral,medium,1,0,78,very_important
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,medium,1,0,44,normal
+Do you offer pricing for bulk order?,bulk_order,sales,neutral,medium,1,0,23,low
+Can I get a discount on this order?,discount_request,sales,neutral,medium,1,0,29,normal
+I need this right now - I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,100,critical
+Do you offer pricing for bulk order? Take your time.,bulk_order,sales,positive,low,1,0,8,low
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,low,1,0,9,low
+Can you please send me the invoice for my last order?,invoice_request,finance,positive,medium,1,0,43,normal
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,medium,1,0,58,important
+seriously I experienced service from your support team. No rush at all.,poor_service,complaint,very_negative,low,1,0,49,normal
+"This is critical, I have contacted you three times and nobody is responding.",no_response_received,followup,negative,high,1,1,100,critical
+"Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+I need the GST invoice for accounting purposes. Whenever you get a chance is fine.,invoice_request,finance,neutral,low,1,0,32,normal
+Do you have this product in blue color?,product_enquiry,sales,neutral,medium,1,0,24,low
+extremely I want to file a complaint about my recent experience.,customer_complaint,complaint,very_negative,low,1,0,73,important
+We need a bulk order of 500 units for our store.,bulk_order,sales,positive,medium,1,0,21,low
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,medium,1,0,61,important
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,low,1,0,71,important
+very I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,83,very_important
+Can we schedule a demo of your product?,demo_request,sales,neutral,low,1,0,17,low
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,41,normal
+There is a mismatch in my transaction history.,transaction_issue,finance,neutral,medium,1,0,49,normal
+Can you send me more photos of the product?,product_enquiry,sales,neutral,medium,1,0,23,low
+Please confirm availability before I place the order.,availability_request,sales,neutral,medium,1,0,22,low
+I received the wrong product in my order.,product_issue,support,negative,medium,1,0,41,normal
+Can you tell me the quote for 10 units?,price_enquiry,sales,neutral,medium,1,0,30,normal
+Is there any discount available for regular customers?,discount_request,sales,neutral,medium,1,0,33,normal
+Do you have availability for size medium?,availability_request,sales,neutral,medium,1,0,28,normal
+How much does the premium package cost?,price_enquiry,sales,positive,medium,1,0,19,low
+Please share the invoice copy for order 4521.,invoice_request,finance,positive,medium,1,0,37,normal
+"Get a free loan approved instantly, reply YES.",spam,other,positive,medium,0,0,7,low
+"any update, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,53,important
+"I'm waiting, could you please respond?",waiting_for_response,followup,neutral,medium,1,1,88,very_important
+very The service I got today was really disappointing.,poor_service,complaint,very_negative,medium,1,0,68,important
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,positive,medium,1,0,18,low
+I have a suggestion to improve your product.,feedback,other,neutral,medium,1,0,22,low
+I am very unhappy with the service I received.,customer_complaint,complaint,negative,low,1,0,45,normal
+Do you deliver to my area?,general_enquiry,other,neutral,medium,1,0,25,normal
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,37,normal
+Please arrange a demo call this week.,demo_request,sales,neutral,medium,1,0,26,normal
+I would like to request a refund for my cancelled order.,refund_request,finance,positive,low,1,0,53,important
+Check out our new collection launching this weekend!,promotional_message,other,positive,medium,1,0,12,low
+"very This is absolutely unacceptable, I am extremely frustrated.",angry_customer,complaint,very_negative,high,1,0,73,important
+My password reset link isn't working.,login_issue,support,negative,high,1,0,61,important
+I have a suggestion to improve your product.,feedback,other,neutral,low,1,0,13,low
+I want to talk to your manager about this issue.,manager_request,complaint,positive,medium,1,0,58,important
+The service appointment was not handled well.,service_issue,support,negative,low,1,0,30,normal
+"Okay, noted, thanks.",no_action_required,other,neutral,medium,0,0,16,low
+Please process my refund as soon as possible.,refund_request,finance,positive,medium,1,0,53,important
+"This is critical, Payment did not go through, payment failed error shown.",payment_failed,finance,negative,high,1,0,100,critical
+I wanted to share some feedback about my recent purchase.,feedback,other,neutral,medium,1,0,25,normal
+seriously I'm locked out of my account since morning.,login_issue,support,very_negative,high,1,0,59,important
+I am very unhappy with the service I received. No rush at all.,customer_complaint,complaint,negative,low,1,0,44,normal
+We need a bulk order of 500 units for our store.,bulk_order,sales,neutral,medium,1,0,29,normal
+Can you tell me the quote for 10 units?,price_enquiry,sales,neutral,medium,1,0,32,normal
+The delivery is delayed and nobody informed me.,delivery_issue,support,negative,medium,1,0,41,normal
+Can you handle a bulk order of 1000 pieces this month?,bulk_order,sales,neutral,medium,1,0,27,normal
+"Exclusive festive sale starts tomorrow, don't miss out.",promotional_message,other,neutral,low,1,0,5,low
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,27,normal
+I need a refund since the product was defective.,refund_request,finance,neutral,low,1,0,59,important
+Emergency! Please escalate this to your senior team immediately.,escalation,complaint,negative,high,1,0,100,critical
+I need this right now - I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,100,critical
+very The delivery is delayed and nobody informed me.,delivery_issue,support,very_negative,low,1,0,40,normal
+I want to buy this product right now.,purchase_request,sales,neutral,medium,1,0,68,important
+Flat 50% off on all items today only.,promotional_message,other,neutral,medium,1,0,22,low
+My transaction failed but I was charged twice.,transaction_issue,finance,positive,low,1,0,66,important
+My order was cancelled without any notice.,order_issue,support,negative,low,1,0,30,normal
+I want to file a complaint about my recent experience.,customer_complaint,complaint,negative,medium,1,0,67,important
+really I want to file a complaint about my recent experience.,customer_complaint,complaint,very_negative,medium,1,0,78,very_important
+Can we schedule a demo of your product?,demo_request,sales,neutral,medium,1,0,25,normal
+seriously The service appointment was not handled well.,service_issue,support,very_negative,medium,1,0,50,important
+"Is this item currently in stock, checking availability?",availability_request,sales,neutral,low,1,0,20,low
+extremely The service has been going on for over a week now.,delayed_service,complaint,very_negative,medium,1,0,68,important
+What are the specifications of this item?,product_enquiry,sales,positive,medium,1,0,18,low
+very This is the second time I've faced service from you.,poor_service,complaint,very_negative,medium,1,0,61,important
+Can I get a discount on this order?,discount_request,sales,positive,medium,1,0,23,low
+Emergency! I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+Can you update me on where things stand?,status_request,followup,neutral,medium,1,1,44,normal
+extremely I paid but the status still says pending. No rush at all.,payment_pending,finance,very_negative,low,1,0,89,very_important
+"Please respond immediately, I need help updating my account settings.",account_issue,support,neutral,high,1,0,95,critical
+Why is my transaction still pending?,payment_pending,finance,negative,medium,1,0,61,important
+"any update, I haven't heard back from anyone.",followup_required,followup,neutral,medium,1,1,66,important
+I am very unhappy with the service I received. Take your time.,customer_complaint,complaint,negative,low,1,0,42,normal
+seriously The service appointment was not handled well.,service_issue,support,very_negative,low,1,0,41,normal
+"Hello, is your business still active? I'm interested in your services.",new_enquiry,sales,positive,medium,1,0,26,normal
+What is the price of this item?,price_enquiry,sales,neutral,low,1,0,16,low
+"Congratulations! You have won a free prize, click here.",spam,other,positive,medium,0,0,13,low
+I wanted to share some feedback about my recent purchase.,feedback,other,positive,medium,1,0,11,low
+really I have contacted you three times and nobody is responding.,no_response_received,followup,very_negative,high,1,1,78,very_important
+"Can I speak to the manager please, this is important. Whenever you get a chance is fine.",manager_request,complaint,neutral,low,1,0,49,normal
+"Get a free loan approved instantly, reply YES.",spam,other,neutral,low,0,0,5,low
+What is the current status of my request?,status_request,followup,positive,medium,1,1,31,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,positive,medium,1,0,60,important
+I tried to pay but it shows payment failed on my end.,payment_failed,finance,negative,high,1,0,100,critical
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,medium,1,0,36,normal
+The product I received is damaged. Take your time.,product_issue,support,negative,low,1,0,25,normal
+My order number 4521 seems to be stuck in processing.,order_issue,support,negative,low,1,0,32,normal
+How much does the premium package cost?,price_enquiry,sales,neutral,medium,1,0,23,low
+Can you tell me the quote for 10 units?,price_enquiry,sales,neutral,medium,1,0,29,normal
+This is the second time I've faced service from you.,poor_service,complaint,negative,medium,1,0,50,important
+I want to purchase this product right now. No rush at all.,purchase_request,sales,neutral,low,1,0,66,important
+I need a quotation for 50 pieces by tomorrow.,quotation_request,sales,positive,medium,1,0,14,low
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,39,normal
+Please connect me with a manager right away.,manager_request,complaint,neutral,medium,1,0,63,important
+Do you deliver to my area?,general_enquiry,other,positive,low,1,0,4,low
+I need a refund since the product was defective.,refund_request,finance,neutral,low,1,0,58,important
+I need this right now - I have contacted you three times and nobody is responding.,no_response_received,followup,negative,high,1,1,100,critical
+My payment is showing as pending for 2 days now.,payment_pending,finance,negative,low,1,0,66,important
+URGENT - Nobody from your team has responded to me yet.,no_response_received,followup,negative,high,1,1,100,critical
+The app keeps crashing every time I open it.,technical_issue,support,negative,medium,1,0,39,normal
+This is a reminder regarding my earlier message.,reminder,followup,neutral,medium,1,1,41,normal
+I already paid for this but there's no confirmation of my order.,money_deducted,finance,negative,high,1,0,100,critical
+Following up as a reminder on my order.,reminder,followup,positive,low,1,1,20,low
+I placed an order yesterday. I haven't received it.,delivery_issue,support,negative,medium,1,0,40,normal
+Please offer some discount since I'm ordering in bulk.,discount_request,sales,neutral,medium,1,0,25,normal
+I see a duplicate transaction on my statement.,transaction_issue,finance,positive,medium,1,0,40,normal
+"Good morning, I wanted to know more about what you offer.",new_enquiry,sales,positive,medium,1,0,17,low
+I need a quote for 50 pieces by tomorrow. Whenever you get a chance is fine.,quotation_request,sales,neutral,low,1,0,17,low
+I need the GST invoice for accounting purposes.,invoice_request,finance,positive,low,1,0,32,normal
+"I'm waiting, could you please respond?",waiting_for_response,followup,positive,medium,1,1,66,important
+Just a gentle reminder about my pending request.,reminder,followup,neutral,medium,1,1,39,normal
+This service is really affecting my business.,delayed_service,complaint,negative,medium,1,0,49,normal
+"My payment failed, but the amount was deducted from my account.",payment_failed,finance,negative,high,1,0,100,critical
+really The service appointment was not handled well.,service_issue,support,very_negative,medium,1,0,45,normal
+Please share the invoice copy for order 4521.,invoice_request,finance,positive,medium,1,0,33,normal
+"I sent a message two days ago, please update please.",followup_required,followup,neutral,low,1,1,34,normal
+I received the wrong product in my order. Take your time.,product_issue,support,negative,low,1,0,28,normal
+The service I received yesterday was very poor.,service_issue,support,negative,medium,1,0,40,normal
+I need this right now - My account shows incorrect information.,account_issue,support,positive,high,1,0,87,very_important
+Can you send me more photos of the product?,product_enquiry,sales,neutral,medium,1,0,32,normal
+Can I get a discount on this order?,discount_request,sales,positive,low,1,0,12,low
+"Congratulations! You have won a free prize, click here.",spam,other,neutral,medium,0,0,20,low
+The amount was deducted from my bank but the order shows unpaid.,money_deducted,finance,negative,high,1,0,71,important
+Do you have availability for size medium?,availability_request,sales,neutral,low,1,0,24,low
+I would like to request a refund for my cancelled order.,refund_request,finance,neutral,medium,1,0,67,important
+Please confirm availability before I place the order.,availability_request,sales,neutral,medium,1,0,24,low
+Please let me know the status of my order.,status_request,followup,neutral,medium,1,1,46,normal
+What are your working hours?,general_enquiry,other,positive,medium,1,0,8,low
+"Please respond immediately, I can't log in to my account, it shows an error.",login_issue,support,negative,high,1,0,98,critical
+Flat 50% off on all items today only.,promotional_message,other,positive,medium,1,0,13,low
+"The product isn't working as expected, please help.",technical_issue,support,negative,medium,1,0,38,normal
+"Can I speak to the manager please, this is important.",manager_request,complaint,neutral,medium,1,0,59,important
+"extremely The product isn't working as expected, please help.",technical_issue,support,very_negative,medium,1,0,54,important
+"Okay, noted, thanks. No rush at all.",no_action_required,other,positive,low,0,0,0,low
+I would like to request a refund for my cancelled order.,refund_request,finance,neutral,low,1,0,53,important

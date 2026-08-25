@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nexa — AI WhatsApp Assistant</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <button id="theme-toggle-btn" class="theme-toggle-btn" title="Toggle dark theme">🌙</button>
+      <div class="brand">
+        <img class="brand-icon" src="icons/logo.png" alt="Nexa logo" />
+        <h1>NEXA</h1>
+      </div>
+      <p class="tagline">Read less. Understand more. Respond to what matters first.</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="important">⭐ Important</button>
+      <button class="tab" data-tab="analysis">📊 Analysis</button>
+      <button class="tab" data-tab="config">⚙️ Config</button>
+    </nav>
+
+    <!-- IMPORTANT TAB -->
+    <section class="tab-panel active" id="panel-important">
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="stat-total">0</div>
+          <div class="stat-label">Total</div>
+        </div>
+        <div class="stat-card stat-critical">
+          <div class="stat-value" id="stat-high">0</div>
+          <div class="stat-label">High Priority</div>
+        </div>
+        <div class="stat-card stat-medium">
+          <div class="stat-value" id="stat-medium">0</div>
+          <div class="stat-label">Medium</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-chats">0</div>
+          <div class="stat-label">Chats</div>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <select id="filter-priority" class="control">
+          <option value="all">All Priorities</option>
+          <option value="critical">🔴 Critical</option>
+          <option value="very_important">🟠 Very Important</option>
+          <option value="important">🟡 Important</option>
+          <option value="normal">🔵 Normal</option>
+          <option value="low">⚪ Low</option>
+        </select>
+        <select id="filter-category" class="control">
+          <option value="all">All Chats</option>
+          <option value="sales">💰 Sales</option>
+          <option value="complaint">😡 Complaints</option>
+          <option value="finance">💳 Payments</option>
+          <option value="followup">🔔 Follow-ups</option>
+          <option value="support">🛠️ Support</option>
+          <option value="other">💬 Other</option>
+        </select>
+      </div>
+
+      <div class="controls-row">
+        <input type="text" id="search-box" class="control search" placeholder="Search messages..." />
+        <button id="refresh-btn" class="btn-primary">
+          <span class="refresh-icon">🔄</span> Refresh Messages
+        </button>
+      </div>
+
+      <div class="panel-link-row">
+        <button id="open-panel-btn" class="panel-link-btn">🚀 Open the floating Nexa panel on WhatsApp Web</button>
+      </div>
+
+      <div id="status-banner" class="status-banner hidden"></div>
+
+      <div id="message-list" class="message-list"></div>
+
+      <div id="empty-state" class="empty-state">
+        <div class="empty-icon">📬</div>
+        <div class="empty-title">No important messages found</div>
+        <div class="empty-subtitle">Open WhatsApp Web and click "Refresh Messages" — Nexa scans your whole chat list without opening any conversation</div>
+      </div>
+    </section>
+
+    <!-- ANALYSIS TAB -->
+    <section class="tab-panel" id="panel-analysis">
+      <h2 class="section-title">Message Breakdown</h2>
+      <div id="category-breakdown" class="breakdown-list"></div>
+
+      <h2 class="section-title">Model Accuracy</h2>
+      <div id="model-metrics" class="metrics-list">
+        <div class="metric-row"><span>Loading metrics…</span></div>
+      </div>
+      <p class="hint-text">Computed on a held-out 20% test split when the models were last trained. See backend/models/metrics.json.</p>
+    </section>
+
+    <!-- CONFIG TAB -->
+    <section class="tab-panel" id="panel-config">
+      <h2 class="section-heading">Backend Connection</h2>
+      <label class="field-label" for="api-base-input">Backend URL</label>
+      <input type="text" id="api-base-input" class="control" placeholder="http://localhost:8000" />
+      <button id="save-api-base" class="btn-test-connection">Test Connection</button>
+      <div id="backend-status" class="status-banner hidden"></div>
+
+      <h2 class="section-heading">Preferences</h2>
+      <div class="toggle-row">
+        <span>Dark theme (WhatsApp colors)</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="dark-theme-toggle" />
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row" style="margin-top: 8px;">
+        <span>Auto-refresh while browsing WhatsApp Web</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="auto-refresh-toggle" />
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <h2 class="section-heading">How Nexa Works</h2>
+      <ol class="how-it-works-list">
+        <li>Reads chats visible on your WhatsApp Web screen — nothing is sent, no automation.</li>
+        <li>Sends message text to your local AI backend for classification.</li>
+        <li>A trained ML model scores urgency, intent and sentiment.</li>
+        <li>You always stay in control — replies are suggested, never auto-sent.</li>
+      </ol>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

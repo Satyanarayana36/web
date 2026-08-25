@@ -1,0 +1,312 @@
+#nexa-panel {
+  /* Light theme (default) — matches WhatsApp's default light UI colors */
+  --nexa-dark-teal: #075E54;
+  --nexa-teal: #128C7E;
+  --nexa-green: #25D366;
+  --nexa-green-ink: #06402F;
+  --nexa-panel-bg: #f7f5f2;
+  --nexa-toolbar-bg: #fff;
+  --nexa-toolbar-border: #eee;
+  --nexa-text-1: #111b21;
+  --nexa-text-2: #37474f;
+  --nexa-text-3: #667781;
+  --nexa-item-bg: #fff;
+  --nexa-chip-bg: #eef1ee;
+  --nexa-chip-text: #52625e;
+  --nexa-btn-open-bg: #eef1ee;
+  --nexa-btn-open-text: #263238;
+  --nexa-input-border: #ddd;
+  --nexa-critical: #E53935;
+  --nexa-very-important: #FB8C00;
+  --nexa-important: #C8A100;
+  --nexa-normal: #1E88E5;
+  --nexa-low: #78827D;
+
+  all: initial;
+  position: fixed;
+  top: 90px;
+  right: 24px;
+  width: 380px;
+  max-height: 82vh;
+  z-index: 2147483000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  color: var(--nexa-text-1);
+  background: var(--nexa-panel-bg);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+/* Dark theme (WhatsApp's actual dark-mode colors) */
+#nexa-panel[data-theme="dark"] {
+  --nexa-dark-teal: #054C41;
+  --nexa-teal: #075E54;
+  --nexa-green: #00A884;
+  --nexa-green-ink: #04231C;
+  --nexa-panel-bg: #111B21;
+  --nexa-toolbar-bg: #202C33;
+  --nexa-toolbar-border: #2A3942;
+  --nexa-text-1: #E9EDEF;
+  --nexa-text-2: #D1D7DB;
+  --nexa-text-3: #8696A0;
+  --nexa-item-bg: #202C33;
+  --nexa-chip-bg: #2A3942;
+  --nexa-chip-text: #D1D7DB;
+  --nexa-btn-open-bg: #2A3942;
+  --nexa-btn-open-text: #E9EDEF;
+  --nexa-input-border: #3B4A54;
+}
+#nexa-panel * { box-sizing: border-box; }
+#nexa-panel.nexa-collapsed .nexa-body { display: none; }
+
+.nexa-header {
+  background: linear-gradient(135deg, var(--nexa-dark-teal), var(--nexa-teal));
+  color: #fff;
+  padding: 12px 14px;
+  cursor: move;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.nexa-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nexa-title {
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nexa-logo-img {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.nexa-header-actions button {
+  background: rgba(255, 255, 255, 0.18);
+  border: none;
+  color: #fff;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-left: 4px;
+}
+.nexa-header-actions button:hover { background: rgba(255, 255, 255, 0.32); }
+.nexa-tagline {
+  font-size: 10.5px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.nexa-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}
+
+.nexa-toolbar {
+  padding: 10px 12px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--nexa-toolbar-bg);
+  border-bottom: 1px solid var(--nexa-toolbar-border);
+}
+.nexa-search {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--nexa-input-border);
+  border-radius: 8px;
+  font-size: 12.5px;
+  outline: none;
+  background: var(--nexa-toolbar-bg);
+  color: var(--nexa-text-1);
+}
+.nexa-search:focus { border-color: var(--nexa-green); }
+.nexa-status {
+  font-size: 11px;
+  color: var(--nexa-text-3);
+  display: flex;
+  justify-content: space-between;
+}
+.nexa-refresh-btn {
+  background: var(--nexa-green);
+  color: var(--nexa-green-ink);
+  border: none;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+}
+.nexa-refresh-btn:disabled { opacity: 0.6; cursor: default; }
+.nexa-refresh-btn.spinning .nexa-spin { display: inline-block; animation: nexa-spin 0.9s linear infinite; }
+@keyframes nexa-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.nexa-scroll-area {
+  overflow-y: auto;
+  flex: 1;
+  padding: 8px 10px 14px;
+  background: var(--nexa-panel-bg);
+}
+
+.nexa-group { margin-bottom: 10px; }
+.nexa-group-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 11.5px;
+  letter-spacing: 0.3px;
+  color: var(--nexa-text-2);
+  padding: 6px 4px;
+  cursor: pointer;
+  user-select: none;
+}
+.nexa-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.nexa-dot-critical { background: var(--nexa-critical); }
+.nexa-dot-very_important { background: var(--nexa-very-important); }
+.nexa-dot-important { background: var(--nexa-important); }
+.nexa-dot-normal { background: var(--nexa-normal); }
+.nexa-dot-low { background: var(--nexa-low); }
+.nexa-chevron { margin-left: auto; color: var(--nexa-text-3); }
+
+.nexa-group-items { display: flex; flex-direction: column; gap: 7px; }
+
+.nexa-item {
+  background: var(--nexa-item-bg);
+  color: var(--nexa-text-1);
+  border-left: 4px solid var(--nexa-low);
+  border-radius: 10px;
+  padding: 9px 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+.nexa-item.band-critical { border-left-color: var(--nexa-critical); }
+.nexa-item.band-very_important { border-left-color: var(--nexa-very-important); }
+.nexa-item.band-important { border-left-color: var(--nexa-important); }
+.nexa-item.band-normal { border-left-color: var(--nexa-normal); }
+.nexa-item.band-low { border-left-color: var(--nexa-low); }
+
+.nexa-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+.nexa-item-name {
+  font-weight: 700;
+  font-size: 12.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--nexa-text-1);
+}
+.nexa-badges { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.nexa-unread {
+  background: var(--nexa-green);
+  color: var(--nexa-green-ink);
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 1px 6px;
+}
+.nexa-priority-badge {
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 2px 7px;
+  color: #fff;
+  white-space: nowrap;
+}
+.nexa-priority-badge.band-critical { background: var(--nexa-critical); }
+.nexa-priority-badge.band-very_important { background: var(--nexa-very-important); }
+.nexa-priority-badge.band-important { background: var(--nexa-important); }
+.nexa-priority-badge.band-normal { background: var(--nexa-normal); }
+.nexa-priority-badge.band-low { background: var(--nexa-low); }
+
+/* Scrollable full-message preview — this is the key requirement: show the
+   whole message, not a 2-line clamp, inside a fixed-height scroll box. */
+.nexa-item-preview {
+  margin-top: 5px;
+  max-height: 64px;
+  overflow-y: auto;
+  font-size: 11.5px;
+  color: var(--nexa-text-2);
+  line-height: 1.4;
+  padding-right: 4px;
+}
+.nexa-item-preview::-webkit-scrollbar { width: 5px; }
+.nexa-item-preview::-webkit-scrollbar-thumb { background: var(--nexa-input-border); border-radius: 4px; }
+
+.nexa-item-meta { margin-top: 6px; display: flex; gap: 5px; flex-wrap: wrap; }
+.nexa-chip {
+  font-size: 9.5px;
+  background: var(--nexa-chip-bg);
+  color: var(--nexa-chip-text);
+  padding: 2px 6px;
+  border-radius: 20px;
+}
+
+.nexa-item-actions { margin-top: 8px; display: flex; gap: 6px; }
+.nexa-btn {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.nexa-btn-open { background: var(--nexa-btn-open-bg); color: var(--nexa-btn-open-text); }
+.nexa-btn-open:hover { filter: brightness(0.95); }
+.nexa-btn-reply { background: var(--nexa-dark-teal); color: #fff; }
+.nexa-btn-reply:hover { background: var(--nexa-teal); }
+.nexa-btn:disabled { opacity: 0.6; cursor: default; }
+
+.nexa-reply-box { margin-top: 8px; display: none; gap: 6px; }
+.nexa-reply-box.open { display: flex; }
+.nexa-reply-textarea {
+  flex: 1;
+  border: 1px solid var(--nexa-input-border);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  resize: none;
+  font-family: inherit;
+  background: var(--nexa-toolbar-bg);
+  color: var(--nexa-text-1);
+}
+.nexa-reply-send {
+  background: var(--nexa-green);
+  color: var(--nexa-green-ink);
+  border: none;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-weight: 700;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.nexa-reply-send:disabled { opacity: 0.6; cursor: default; }
+.nexa-reply-error {
+  display: none;
+  margin-top: 5px;
+  font-size: 10.5px;
+  color: var(--nexa-critical);
+}
+.nexa-reply-error.show { display: block; }
+
+.nexa-empty {
+  text-align: center;
+  padding: 30px 10px;
+  color: var(--nexa-text-3);
+  font-size: 12px;
+}

@@ -1,0 +1,574 @@
+/* ---------- Theme variables ----------
+   Two WhatsApp-accurate palettes, toggled via [data-theme] on <body>.
+   Light is the default (matches WhatsApp's default light UI); Dark matches
+   WhatsApp's actual dark-mode colors (#111B21 bg, #202C33 surfaces, #00A884
+   accent green). Status colors (critical/important/etc.) are shared across
+   both themes since they're semantic, not brand colors.
+*/
+:root,
+[data-theme="light"] {
+  --wa-header-1: #075E54;
+  --wa-header-2: #128C7E;
+  --wa-header-3: #0e8c7a;
+  --wa-green: #25D366;
+  --wa-green-ink: #06402F;
+  --wa-bg: #F0F2F5;
+  --wa-text-1: #111B21;
+  --wa-text-2: #3B4A4D;
+  --wa-text-3: #667781;
+  --wa-surface-soft: rgba(7, 94, 84, 0.08);
+  --wa-surface-soft-hover: rgba(7, 94, 84, 0.15);
+  --wa-divider: rgba(7, 94, 84, 0.22);
+  --wa-header-text-2: rgba(255, 255, 255, 0.85);
+  --wa-header-text-3: rgba(255, 255, 255, 0.7);
+  --wa-header-chip-bg: rgba(255, 255, 255, 0.18);
+  --wa-header-chip-hover: rgba(255, 255, 255, 0.3);
+}
+[data-theme="dark"] {
+  --wa-header-1: #054C41;
+  --wa-header-2: #075E54;
+  --wa-header-3: #0b6b5c;
+  --wa-green: #00A884;
+  --wa-green-ink: #04231C;
+  --wa-bg: #111B21;
+  --wa-text-1: #E9EDEF;
+  --wa-text-2: #D1D7DB;
+  --wa-text-3: #8696A0;
+  --wa-surface-soft: rgba(255, 255, 255, 0.07);
+  --wa-surface-soft-hover: rgba(255, 255, 255, 0.14);
+  --wa-divider: rgba(255, 255, 255, 0.14);
+  --wa-header-text-2: rgba(255, 255, 255, 0.85);
+  --wa-header-text-3: rgba(255, 255, 255, 0.65);
+  --wa-header-chip-bg: rgba(255, 255, 255, 0.1);
+  --wa-header-chip-hover: rgba(255, 255, 255, 0.2);
+}
+
+:root {
+  /* Fixed brand/status colors — shared across both themes */
+  --wa-dark-teal: #075E54;
+  --wa-teal: #128C7E;
+  --wa-light-green: #DCF8C6;
+  --wa-panel-bg: #ECE5DD;
+  --wa-ink: #111B21;
+  --wa-critical: #E53935;
+  --wa-very-important: #FB8C00;
+  --wa-important: #F2C300;
+  --wa-normal: #29B6F6;
+  --wa-low: #9AA5A0;
+  --card-bg-solid: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 380px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--wa-text-1);
+}
+
+.app {
+  background: var(--wa-bg);
+  min-height: 560px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header — keeps WhatsApp's teal brand gradient in both themes (just a
+   darker variant in Dark mode), since that's WhatsApp's actual brand color
+   regardless of light/dark preference. */
+.app-header {
+  text-align: center;
+  padding: 16px 20px 14px;
+  background: linear-gradient(160deg, var(--wa-header-1) 0%, var(--wa-header-2) 45%, var(--wa-header-3) 100%);
+  position: relative;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--wa-header-chip-bg);
+  padding: 2px;
+}
+.brand h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #ffffff;
+}
+.tagline {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--wa-header-text-2);
+}
+.theme-toggle-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: var(--wa-header-chip-bg);
+  border: none;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.theme-toggle-btn:hover { background: var(--wa-header-chip-hover); }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 6px;
+  padding: 10px 16px 0;
+  margin-bottom: 12px;
+}
+.tab {
+  flex: 1;
+  background: var(--wa-surface-soft);
+  border: none;
+  color: var(--wa-text-2);
+  padding: 10px 4px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+.tab:hover {
+  background: var(--wa-surface-soft-hover);
+}
+.tab.active {
+  background: var(--wa-green);
+  color: var(--wa-green-ink);
+}
+
+/* Panels */
+.tab-panel {
+  display: none;
+  padding: 4px 16px 20px;
+  flex: 1;
+  overflow-y: auto;
+  max-height: 480px;
+}
+.tab-panel.active {
+  display: block;
+}
+
+/* Stat cards */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.stat-card {
+  background: var(--wa-surface-soft);
+  border-radius: 12px;
+  padding: 10px 4px;
+  text-align: center;
+}
+.stat-card.stat-critical { background: rgba(229, 57, 53, 0.18); }
+.stat-card.stat-medium { background: rgba(242, 195, 0, 0.18); }
+.stat-value {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--wa-text-1);
+}
+.stat-label {
+  font-size: 10.5px;
+  color: var(--wa-text-2);
+  margin-top: 2px;
+}
+
+/* Controls */
+.controls-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.control {
+  flex: 1;
+  background: var(--card-bg-solid);
+  border: 1px solid var(--wa-divider);
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 12.5px;
+  color: var(--wa-ink);
+}
+.control:focus {
+  outline: 2px solid var(--wa-green);
+}
+.btn-primary {
+  background: var(--wa-green);
+  color: var(--wa-green-ink);
+  border: none;
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: filter 0.15s ease;
+}
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-primary:disabled { opacity: 0.6; cursor: default; }
+
+.btn-secondary {
+  margin-top: 8px;
+  background: var(--wa-surface-soft);
+  color: var(--wa-text-1);
+  border: 1px solid var(--wa-divider);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.refresh-icon {
+  display: inline-block;
+}
+.refreshing .refresh-icon {
+  animation: spin 0.9s linear infinite;
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Status banner */
+.status-banner {
+  margin: 4px 0 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  background: var(--wa-surface-soft);
+  color: var(--wa-text-1);
+}
+.status-banner.error { background: rgba(229, 57, 53, 0.22); }
+.status-banner.success { background: rgba(37, 211, 102, 0.2); }
+.hidden { display: none; }
+
+/* Message list — cards stay a light, readable surface in both themes since
+   they carry dense message text (like a sheet of paper on the app chrome). */
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.message-card {
+  background: var(--card-bg-solid);
+  color: var(--wa-ink);
+  border-radius: 12px;
+  padding: 10px 12px;
+  border-left: 5px solid var(--wa-low);
+  cursor: pointer;
+}
+.message-card.band-critical { border-left-color: var(--wa-critical); }
+.message-card.band-very_important { border-left-color: var(--wa-very-important); }
+.message-card.band-important { border-left-color: var(--wa-important); }
+.message-card.band-normal { border-left-color: var(--wa-normal); }
+.message-card.band-low { border-left-color: var(--wa-low); }
+
+.message-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.message-card-chat {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 220px;
+}
+.message-card-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 20px;
+  color: #fff;
+  white-space: nowrap;
+}
+.badge-critical { background: var(--wa-critical); }
+.badge-very_important { background: var(--wa-very-important); }
+.badge-important { background: #C8A100; }
+.badge-normal { background: #1E88E5; }
+.badge-low { background: #78827D; }
+
+.message-card-text {
+  font-size: 12px;
+  color: #3B4A4D;
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.message-card-meta {
+  margin-top: 6px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.meta-chip {
+  font-size: 10px;
+  background: var(--wa-panel-bg);
+  color: #4B5A56;
+  padding: 2px 7px;
+  border-radius: 20px;
+}
+
+.message-card-detail {
+  display: none;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #D9D2C8;
+  font-size: 11.5px;
+  color: #37464A;
+}
+.message-card.expanded .message-card-detail {
+  display: block;
+}
+.detail-heading {
+  font-weight: 700;
+  margin-top: 6px;
+  margin-bottom: 2px;
+}
+.detail-heading:first-child { margin-top: 0; }
+.detail-list {
+  padding-left: 16px;
+}
+.detail-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+.detail-btn {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.detail-btn-open { background: var(--wa-panel-bg); color: var(--wa-ink); }
+.detail-btn-open:hover { background: #ddd4c8; }
+.detail-btn-reply { background: var(--wa-dark-teal); color: #fff; }
+.detail-btn-reply:hover { background: #06483f; }
+.detail-btn:disabled { opacity: 0.6; cursor: default; }
+.detail-reply-box {
+  display: none;
+  margin-top: 8px;
+  gap: 6px;
+}
+.detail-reply-box.open { display: flex; }
+.detail-reply-textarea {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-family: inherit;
+  resize: none;
+}
+.detail-reply-send {
+  background: var(--wa-green);
+  color: var(--wa-green-ink);
+  border: none;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-weight: 700;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.detail-reply-send:disabled { opacity: 0.6; cursor: default; }
+.detail-reply-error {
+  display: none;
+  margin-top: 6px;
+  font-size: 10.5px;
+  color: var(--wa-critical);
+}
+.detail-reply-error.show { display: block; }
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 42px 12px;
+}
+.empty-icon { font-size: 40px; margin-bottom: 10px; }
+.empty-title { font-weight: 700; font-size: 14px; color: var(--wa-text-1); }
+.empty-subtitle {
+  font-size: 11.5px;
+  color: var(--wa-text-3);
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+/* Analysis tab */
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  margin: 10px 0 8px;
+  color: var(--wa-text-1);
+}
+.breakdown-list, .metrics-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.breakdown-row, .metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--wa-surface-soft);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: var(--wa-text-1);
+}
+.breakdown-bar-track {
+  flex: 1;
+  height: 6px;
+  background: var(--wa-divider);
+  border-radius: 4px;
+  margin: 0 8px;
+  overflow: hidden;
+}
+.breakdown-bar-fill {
+  height: 100%;
+  background: var(--wa-green);
+}
+.hint-text {
+  font-size: 11px;
+  color: var(--wa-text-3);
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+/* Config tab */
+.field-label {
+  display: block;
+  font-size: 11.5px;
+  color: var(--wa-text-2);
+  margin: 8px 0 4px;
+}
+
+.section-heading {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin: 16px 0 8px;
+  color: var(--wa-text-1);
+}
+.section-heading:first-child { margin-top: 4px; }
+
+.btn-test-connection {
+  width: 100%;
+  background: var(--wa-green);
+  color: var(--wa-green-ink);
+  border: none;
+  border-radius: 10px;
+  padding: 11px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+}
+.btn-test-connection:hover { filter: brightness(1.05); }
+.btn-test-connection:active { transform: translateY(1px); }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--wa-surface-soft);
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 12.5px;
+  color: var(--wa-text-1);
+}
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 38px;
+  height: 22px;
+  flex-shrink: 0;
+}
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: var(--wa-divider);
+  transition: 0.2s;
+  border-radius: 22px;
+}
+.toggle-slider::before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  bottom: 3px;
+  background-color: #fff;
+  transition: 0.2s;
+  border-radius: 50%;
+}
+.toggle-switch input:checked + .toggle-slider {
+  background-color: var(--wa-green);
+}
+.toggle-switch input:checked + .toggle-slider::before {
+  transform: translateX(16px);
+}
+
+.how-it-works-list {
+  padding-left: 18px;
+  font-size: 11.5px;
+  color: var(--wa-text-2);
+  line-height: 1.55;
+}
+.how-it-works-list li { margin-bottom: 6px; }
+
+/* Panel launcher link */
+.panel-link-row {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.panel-link-btn {
+  background: none;
+  border: none;
+  color: var(--wa-text-3);
+  font-size: 11px;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 4px;
+}
+.panel-link-btn:hover { color: var(--wa-text-1); }

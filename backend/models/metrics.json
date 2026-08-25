@@ -1,0 +1,71 @@
+{
+  "intent": {
+    "accuracy": 1.0,
+    "weighted_f1": 1.0,
+    "classes": [
+      "account_issue",
+      "angry_customer",
+      "appreciation",
+      "availability_request",
+      "bulk_order",
+      "customer_complaint",
+      "delayed_service",
+      "delivery_issue",
+      "demo_request",
+      "discount_request",
+      "escalation",
+      "feedback",
+      "followup_required",
+      "general_enquiry",
+      "invoice_request",
+      "login_issue",
+      "manager_request",
+      "money_deducted",
+      "new_enquiry",
+      "no_action_required",
+      "no_response_received",
+      "order_issue",
+      "payment_failed",
+      "payment_pending",
+      "poor_service",
+      "price_enquiry",
+      "product_enquiry",
+      "product_issue",
+      "promotional_message",
+      "purchase_request",
+      "quotation_request",
+      "refund_request",
+      "reminder",
+      "service_issue",
+      "spam",
+      "status_request",
+      "technical_issue",
+      "transaction_issue",
+      "waiting_for_response"
+    ]
+  },
+  "sentiment": {
+    "accuracy": 0.755,
+    "weighted_f1": 0.7393,
+    "classes": [
+      "negative",
+      "neutral",
+      "positive",
+      "very_negative"
+    ]
+  },
+  "priority": {
+    "accuracy": 0.7493,
+    "weighted_f1": 0.7455,
+    "classes": [
+      "critical",
+      "important",
+      "low",
+      "normal",
+      "very_important"
+    ]
+  },
+  "dataset_size": 1755,
+  "train_size": 1404,
+  "test_size": 351
+}
